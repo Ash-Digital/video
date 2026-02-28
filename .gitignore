@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Video/exports
+exports/
+*.mp4
+*.mov
+*.mxf
+
+# NLE caches
+*.prproj.user
+*.aep Auto-Save/
+*.fcpbundle
+
+# Logs/temp
+*.log
+*.tmp
