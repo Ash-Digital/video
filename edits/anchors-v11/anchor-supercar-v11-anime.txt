@@ -1,0 +1,13 @@
+Use case: style-lock anchor for 30-second dental anime trailer
+Primary request: anime-only generic luxury supercar anchor for exterior success shots
+Scene/background: clinic curbside at golden hour, clean urban street, no people
+Subject: sleek low-profile graphite supercar, no badges or logos
+Action: parked static hero hold, light reflections only
+Camera: low three-quarter hero framing, locked composition
+Lighting/mood: warm sunset rim light with controlled cel-shaded contrast
+Color palette: graphite gray, warm amber, muted teal shadows
+Style/format: high-end 2D anime feature film, hand-drawn linework, cel shading, consistent line weight, painterly 2D backgrounds
+Timing/beats: hold steady for 4 seconds
+Audio: none
+Constraints: anime style lock reference, no logos, no text overlays
+Avoid: photoreal rendering, live-action lens artifacts, CGI plastic body panels, wheel distortion, style switching

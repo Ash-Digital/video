@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772305457,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a33c315d3c8193a7c64b270db9e33c079e8a3bc65f70e5",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 product reveal moment\nPrimary request: Dentist B shows Root Data on a tablet/monitor to Dentist A inside office\nScene/background: same anchor office environment, now slightly brighter and cleaner\nSubject: Dentist A and Dentist B beside desk viewing clean organized dashboard with green/teal structure\nAction: Dentist B gestures to simplified data map, Dentist A watches intently\nCamera: medium two-shot from slight side angle, subtle dolly-in\nLighting/mood: transition toward hopeful, cleaner key light\nColor palette: charcoal base with controlled green/teal accents\nStyle/format: stylized CG cinematic realism, clear screen composition\nTiming/beats: 0-2s reveal screen, 2-4s shared recognition moment\nAudio: light tonal lift, subtle tech ambience\nConstraints: no logos or on-screen captions, no real people\nAvoid: unreadable UI, hand deformation, excessive screen glare",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772305529,
+    "created_at": 1772305457,
+    "error": null,
+    "expires_at": 1772309129,
+    "id": "video_69a33c315d3c8193a7c64b270db9e33c079e8a3bc65f70e5",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 product reveal moment\nPrimary request: Dentist B shows Root Data on a tablet/monitor to Dentist A inside office\nScene/background: same anchor office environment, now slightly brighter and cleaner\nSubject: Dentist A and Dentist B beside desk viewing clean organized dashboard with green/teal structure\nAction: Dentist B gestures to simplified data map, Dentist A watches intently\nCamera: medium two-shot from slight side angle, subtle dolly-in\nLighting/mood: transition toward hopeful, cleaner key light\nColor palette: charcoal base with controlled green/teal accents\nStyle/format: stylized CG cinematic realism, clear screen composition\nTiming/beats: 0-2s reveal screen, 2-4s shared recognition moment\nAudio: light tonal lift, subtle tech ambience\nConstraints: no logos or on-screen captions, no real people\nAvoid: unreadable UI, hand deformation, excessive screen glare",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

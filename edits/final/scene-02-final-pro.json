@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772304601,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a338d91bf88190b44b20c89909d3ad04e7e0ef285458a1",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 final quality render\nPrimary request: stylized fictional dentist walks from desk to office doorway with clear readable motion\nScene/background: modern dental office interior, family-friendly setting\nSubject: same stylized fictional dentist character continuity\nAction: stands, walks calmly to doorway, exits frame\nCamera: stable medium follow shot from behind-left\nLighting/mood: professional cinematic lighting, clean contrast\nColor palette: charcoal, cool neutrals, subtle warm doorway edge\nStyle/format: stylized CG realism\nTiming/beats: 0-1s stand, 1-3s walk, 3-4s doorway exit\nAudio: ambient room tone only\nConstraints: under-18 safe, no violence, no distress emphasis, no logos, no text overlays\nAvoid: jitter, flicker, unreadable motion",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772304731,
+    "created_at": 1772304601,
+    "error": null,
+    "expires_at": 1772308331,
+    "id": "video_69a338d91bf88190b44b20c89909d3ad04e7e0ef285458a1",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 final quality render\nPrimary request: stylized fictional dentist walks from desk to office doorway with clear readable motion\nScene/background: modern dental office interior, family-friendly setting\nSubject: same stylized fictional dentist character continuity\nAction: stands, walks calmly to doorway, exits frame\nCamera: stable medium follow shot from behind-left\nLighting/mood: professional cinematic lighting, clean contrast\nColor palette: charcoal, cool neutrals, subtle warm doorway edge\nStyle/format: stylized CG realism\nTiming/beats: 0-1s stand, 1-3s walk, 3-4s doorway exit\nAudio: ambient room tone only\nConstraints: under-18 safe, no violence, no distress emphasis, no logos, no text overlays\nAvoid: jitter, flicker, unreadable motion",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

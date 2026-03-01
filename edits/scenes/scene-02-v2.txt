@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 02 readability refinement
+Primary request: same shot, improve silhouette clarity of Dentist A against doorway light only
+Scene/background: unchanged office-to-door path
+Subject: same Dentist A
+Action: same movement pattern
+Camera: unchanged follow shot
+Lighting/mood: slightly brighter doorway edge light for separation
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: unchanged
+Audio: unchanged
+Constraints: keep blocking and camera path identical; adjust separation only
+Avoid: blown doorway highlights, shadow flicker

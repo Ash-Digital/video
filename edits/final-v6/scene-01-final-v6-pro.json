@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772383129,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a46b9955c881989337e6e6aa297d6c04fe2002fc67f852",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot\nPrimary request: a dentist is frustrated while staring at a data dashboard that is all red\nScene/background: private dental office at night, desk setup, monitor as key light source\nSubject: fictional adult male dentist in scrubs and lab coat, tired expression\nAction: he studies the red dashboard, exhales, jaw tightens, slight head drop\nCamera: close-up over-shoulder to profile, subtle slow push-in\nLighting/mood: moody low-key, monitor glow on face, tense but grounded\nColor palette: charcoal, deep red alerts, cool gray neutrals\nStyle/format: photoreal cinematic realism, live-action look\nTiming/beats: 0-2s dashboard read, 2-4s emotional frustration hold\nAudio: low room tone, faint HVAC hum\nConstraints: no logos, no text overlays, fictional adults only\nAvoid: CGI/cartoon look, flicker, unreadable UI, shaky cam",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772383265,
+    "created_at": 1772383129,
+    "error": null,
+    "expires_at": 1772386865,
+    "id": "video_69a46b9955c881989337e6e6aa297d6c04fe2002fc67f852",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot\nPrimary request: a dentist is frustrated while staring at a data dashboard that is all red\nScene/background: private dental office at night, desk setup, monitor as key light source\nSubject: fictional adult male dentist in scrubs and lab coat, tired expression\nAction: he studies the red dashboard, exhales, jaw tightens, slight head drop\nCamera: close-up over-shoulder to profile, subtle slow push-in\nLighting/mood: moody low-key, monitor glow on face, tense but grounded\nColor palette: charcoal, deep red alerts, cool gray neutrals\nStyle/format: photoreal cinematic realism, live-action look\nTiming/beats: 0-2s dashboard read, 2-4s emotional frustration hold\nAudio: low room tone, faint HVAC hum\nConstraints: no logos, no text overlays, fictional adults only\nAvoid: CGI/cartoon look, flicker, unreadable UI, shaky cam",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 03 transition continuity (v4 final pass)
+Primary request: introduce Dentist B and the supercar as a clear but grounded contrast moment
+Scene/background: same clinic exterior world continuity, early evening ambience
+Subject: Dentist B and metallic graphite luxury supercar with consistent silhouette and material response
+Action: controlled car arrival, Dentist B exits calmly, acknowledges Dentist A with one confident gesture
+Camera: single wide-to-medium reveal move, smooth braking settle, clean composition lock
+Lighting/mood: warmer than problem phase but still balanced and realistic
+Color palette: charcoal base, restrained amber highlights, subtle teal accents
+Style/format: stylized CG cinematic realism matching scenes 01-02 v4 treatment
+Timing/beats: 0-2s arrival, 2-3.2s exit and acknowledgment, 3.2-4s hold
+Audio: restrained premium engine tone with soft city ambience
+Global invariants: same Dentist B identity, same supercar shape, same clinic environment continuity
+Constraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text
+Avoid: badge-like emblems, wheel distortion, abrupt motion blur spikes

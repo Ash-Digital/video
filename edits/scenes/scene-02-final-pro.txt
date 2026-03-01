@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 02 final quality render
+Primary request: stylized fictional dentist walks from desk to office doorway with clear readable motion
+Scene/background: modern dental office interior, family-friendly setting
+Subject: same stylized fictional dentist character continuity
+Action: stands, walks calmly to doorway, exits frame
+Camera: stable medium follow shot from behind-left
+Lighting/mood: professional cinematic lighting, clean contrast
+Color palette: charcoal, cool neutrals, subtle warm doorway edge
+Style/format: stylized CG realism
+Timing/beats: 0-1s stand, 1-3s walk, 3-4s doorway exit
+Audio: ambient room tone only
+Constraints: under-18 safe, no violence, no distress emphasis, no logos, no text overlays
+Avoid: jitter, flicker, unreadable motion

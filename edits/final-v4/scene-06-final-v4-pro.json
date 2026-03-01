@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772380696,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a4621887088193bed05561718e55bf03e2e459775da1c4",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 06 payoff continuity (v4 final pass)\nPrimary request: show clear business outcome with organized patient demand outside the same clinic\nScene/background: same clinic exterior continuity in brighter outcome-phase daylight\nSubject: Dentist A near entrance with a readable orderly line of adult patients\nAction: steady patient flow toward entrance while Dentist A greets calmly\nCamera: one wide establishing lateral glide with smooth cadence and stable final lock\nLighting/mood: bright, trustworthy, and clean without overexposure\nColor palette: neutral light tones with restrained green accents and natural skin tones\nStyle/format: stylized CG cinematic realism consistent with entire v4 set\nTiming/beats: 0-3s reveal queue, 3-6s steady flow, 6-8s confident hero hold\nAudio: natural city ambience with subtle positive lift\nGlobal invariants: same clinic environment continuity, same Dentist A identity, same motion language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: crowd chaos, repeated clone faces, overlapping silhouettes, jittery extras",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772380956,
+    "created_at": 1772380696,
+    "error": null,
+    "expires_at": 1772384556,
+    "id": "video_69a4621887088193bed05561718e55bf03e2e459775da1c4",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 06 payoff continuity (v4 final pass)\nPrimary request: show clear business outcome with organized patient demand outside the same clinic\nScene/background: same clinic exterior continuity in brighter outcome-phase daylight\nSubject: Dentist A near entrance with a readable orderly line of adult patients\nAction: steady patient flow toward entrance while Dentist A greets calmly\nCamera: one wide establishing lateral glide with smooth cadence and stable final lock\nLighting/mood: bright, trustworthy, and clean without overexposure\nColor palette: neutral light tones with restrained green accents and natural skin tones\nStyle/format: stylized CG cinematic realism consistent with entire v4 set\nTiming/beats: 0-3s reveal queue, 3-6s steady flow, 6-8s confident hero hold\nAudio: natural city ambience with subtle positive lift\nGlobal invariants: same clinic environment continuity, same Dentist A identity, same motion language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: crowd chaos, repeated clone faces, overlapping silhouettes, jittery extras",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

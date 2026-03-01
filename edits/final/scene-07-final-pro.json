@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772308156,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a346bc3d988190a3e760af6bdc5f2b07e2e55da393f582",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 timing polish\nPrimary request: same shot, smooth vehicle acceleration curve and end hold only\nScene/background: unchanged\nSubject: unchanged\nAction: same departure with refined acceleration easing\nCamera: unchanged\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve beat timing, polish movement cadence only\nAudio: unchanged\nConstraints: no framing changes; timing polish only\nAvoid: acceleration stutter, camera micro jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772308290,
+    "created_at": 1772308156,
+    "error": null,
+    "expires_at": 1772311890,
+    "id": "video_69a346bc3d988190a3e760af6bdc5f2b07e2e55da393f582",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 timing polish\nPrimary request: same shot, smooth vehicle acceleration curve and end hold only\nScene/background: unchanged\nSubject: unchanged\nAction: same departure with refined acceleration easing\nCamera: unchanged\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve beat timing, polish movement cadence only\nAudio: unchanged\nConstraints: no framing changes; timing polish only\nAvoid: acceleration stutter, camera micro jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

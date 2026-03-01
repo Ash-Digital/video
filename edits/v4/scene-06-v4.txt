@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 06 payoff continuity (v4 final pass)
+Primary request: show clear business outcome with organized patient demand outside the same clinic
+Scene/background: same clinic exterior continuity in brighter outcome-phase daylight
+Subject: Dentist A near entrance with a readable orderly line of adult patients
+Action: steady patient flow toward entrance while Dentist A greets calmly
+Camera: one wide establishing lateral glide with smooth cadence and stable final lock
+Lighting/mood: bright, trustworthy, and clean without overexposure
+Color palette: neutral light tones with restrained green accents and natural skin tones
+Style/format: stylized CG cinematic realism consistent with entire v4 set
+Timing/beats: 0-3s reveal queue, 3-6s steady flow, 6-8s confident hero hold
+Audio: natural city ambience with subtle positive lift
+Global invariants: same clinic environment continuity, same Dentist A identity, same motion language
+Constraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text
+Avoid: crowd chaos, repeated clone faces, overlapping silhouettes, jittery extras

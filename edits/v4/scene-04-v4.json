@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772379270,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a45c8663908198b003c2100e6670ee067eb9010dba6fb1",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 inflection anchor (v4 cohesion pass)\nPrimary request: show the clear turning point where Dentist B introduces Root Data to Dentist A\nScene/background: same continuity office environment, brighter than scenes 01-02 but still cinematic\nSubject: Dentist A and Dentist B at desk with clean structured green/teal dashboard visible\nAction: Dentist B gives one clear gesture to the screen, Dentist A registers understanding and calm focus\nCamera: medium two-shot with one gentle forward move, stable end hold\nLighting/mood: balanced transition lighting, reduced contrast from problem phase, hopeful but grounded\nColor palette: charcoal base with controlled teal/green accents and neutral skin tones\nStyle/format: stylized CG cinematic realism matching scene 01 rendering characteristics\nTiming/beats: 0-1.8s reveal, 1.8-3.2s gesture and reaction, 3.2-4s compositional hold\nAudio: subtle tonal lift, restrained ambience\nGlobal invariants: same Dentist A/B identities, same office geometry, same dashboard visual grammar\nConstraints: under-18 safe, fictional people only, no logos/trademarks, no captions\nAvoid: screen glare bloom, hand deformation, abrupt motion changes",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772379344,
+    "created_at": 1772379270,
+    "error": null,
+    "expires_at": 1772382944,
+    "id": "video_69a45c8663908198b003c2100e6670ee067eb9010dba6fb1",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 inflection anchor (v4 cohesion pass)\nPrimary request: show the clear turning point where Dentist B introduces Root Data to Dentist A\nScene/background: same continuity office environment, brighter than scenes 01-02 but still cinematic\nSubject: Dentist A and Dentist B at desk with clean structured green/teal dashboard visible\nAction: Dentist B gives one clear gesture to the screen, Dentist A registers understanding and calm focus\nCamera: medium two-shot with one gentle forward move, stable end hold\nLighting/mood: balanced transition lighting, reduced contrast from problem phase, hopeful but grounded\nColor palette: charcoal base with controlled teal/green accents and neutral skin tones\nStyle/format: stylized CG cinematic realism matching scene 01 rendering characteristics\nTiming/beats: 0-1.8s reveal, 1.8-3.2s gesture and reaction, 3.2-4s compositional hold\nAudio: subtle tonal lift, restrained ambience\nGlobal invariants: same Dentist A/B identities, same office geometry, same dashboard visual grammar\nConstraints: under-18 safe, fictional people only, no logos/trademarks, no captions\nAvoid: screen glare bloom, hand deformation, abrupt motion changes",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

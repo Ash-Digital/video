@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772379347,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a45cd394c081938e3f6457e23c36a4087a09e9de7d4348",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 payoff anchor (v4 cohesion pass)\nPrimary request: deliver a cohesive success-phase ending with Dentist A departing confidently in the same luxury supercar\nScene/background: same clinic exterior continuity at warm golden hour, clean depth and readable street perspective\nSubject: Dentist A in metallic graphite supercar, premium but grounded finish\nAction: brief hero settle, smooth pull-away, clean final departure hold\nCamera: low three-quarter hero angle transitioning to a subtle trailing perspective with stable lock\nLighting/mood: bright confident outcome tone with controlled warm highlights and clean shadow detail\nColor palette: graphite metallic, warm amber accents, soft teal reflections\nStyle/format: stylized CG cinematic realism consistent with scenes 01 and 04\nTiming/beats: 0-1s hero establish, 1-3s controlled acceleration, 3-4s composed exit hold\nAudio: restrained premium engine tone with gentle ambient resolve\nGlobal invariants: same Dentist A identity, same supercar silhouette, same clinic world continuity\nConstraints: under-18 safe, fictional people only, no logos/trademarks, no text overlays\nAvoid: over-aggressive blur, badge-like emblems, acceleration stutter, camera jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772379533,
+    "created_at": 1772379347,
+    "error": null,
+    "expires_at": 1772383133,
+    "id": "video_69a45cd394c081938e3f6457e23c36a4087a09e9de7d4348",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 payoff anchor (v4 cohesion pass)\nPrimary request: deliver a cohesive success-phase ending with Dentist A departing confidently in the same luxury supercar\nScene/background: same clinic exterior continuity at warm golden hour, clean depth and readable street perspective\nSubject: Dentist A in metallic graphite supercar, premium but grounded finish\nAction: brief hero settle, smooth pull-away, clean final departure hold\nCamera: low three-quarter hero angle transitioning to a subtle trailing perspective with stable lock\nLighting/mood: bright confident outcome tone with controlled warm highlights and clean shadow detail\nColor palette: graphite metallic, warm amber accents, soft teal reflections\nStyle/format: stylized CG cinematic realism consistent with scenes 01 and 04\nTiming/beats: 0-1s hero establish, 1-3s controlled acceleration, 3-4s composed exit hold\nAudio: restrained premium engine tone with gentle ambient resolve\nGlobal invariants: same Dentist A identity, same supercar silhouette, same clinic world continuity\nConstraints: under-18 safe, fictional people only, no logos/trademarks, no text overlays\nAvoid: over-aggressive blur, badge-like emblems, acceleration stutter, camera jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772308150,
+  "created_at": 1772308041,
+  "error": null,
+  "expires_at": 1772311750,
+  "id": "video_69a34649c92081908364b067b59833e503e61773b07f9116",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second Root Data trailer, scene 07 timing polish\nPrimary request: same shot, smooth vehicle acceleration curve and end hold only\nScene/background: unchanged\nSubject: unchanged\nAction: same departure with refined acceleration easing\nCamera: unchanged\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve beat timing, polish movement cadence only\nAudio: unchanged\nConstraints: no framing changes; timing polish only\nAvoid: acceleration stutter, camera micro jitter",
+  "remixed_from_video_id": "video_69a34562658481939a41d00c2a18fb0c0d8c93377260295c",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "completed"
+}

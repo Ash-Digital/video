@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772383851,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a46e6bbedc8193b9d85fcc2b1f6f82040a1fc0e2041255",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, business payoff proof\nPrimary request: dentist looks out from his office and sees patients lining up\nScene/background: clinic exterior visible through window or doorway line\nSubject: same dentist in foreground, queue of adult patients outside\nAction: he looks out, realizes demand is up, subtle relieved smile\nCamera: from behind dentist to exterior reveal, gentle move then hold\nLighting/mood: bright, hopeful, credible\nColor palette: clean daylight neutrals with subtle green accents\nStyle/format: photoreal live-action cinematic realism\nTiming/beats: 0-2s reveal line, 2-4s reaction hold\nAudio: natural street ambience and soft positive underscore\nConstraints: orderly realistic queue, no logos, no text overlays\nAvoid: duplicated faces, crowd chaos, overacted reaction",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772383995,
+    "created_at": 1772383851,
+    "error": null,
+    "expires_at": 1772387595,
+    "id": "video_69a46e6bbedc8193b9d85fcc2b1f6f82040a1fc0e2041255",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, business payoff proof\nPrimary request: dentist looks out from his office and sees patients lining up\nScene/background: clinic exterior visible through window or doorway line\nSubject: same dentist in foreground, queue of adult patients outside\nAction: he looks out, realizes demand is up, subtle relieved smile\nCamera: from behind dentist to exterior reveal, gentle move then hold\nLighting/mood: bright, hopeful, credible\nColor palette: clean daylight neutrals with subtle green accents\nStyle/format: photoreal live-action cinematic realism\nTiming/beats: 0-2s reveal line, 2-4s reaction hold\nAudio: natural street ambience and soft positive underscore\nConstraints: orderly realistic queue, no logos, no text overlays\nAvoid: duplicated faces, crowd chaos, overacted reaction",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

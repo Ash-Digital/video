@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772306116,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a33ec43e548190b9384fc056a8e6060c781bd744b8ae03",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 transformation\nPrimary request: Dentist A dashboard transitions from red chaotic metrics to clear green organized metrics\nScene/background: same office desk and monitor, Dentist A foreground profile\nSubject: monitor transformation and Dentist A emotional shift from stress to relief\nAction: red clusters reorganize into clean green pathways while Dentist A posture relaxes and smiles slightly\nCamera: close medium on monitor plus face profile, stable slight push-in\nLighting/mood: clear shift from dim tension to balanced confident light\nColor palette: start red/charcoal, end green/teal/neutral\nStyle/format: stylized CG cinematic realism\nTiming/beats: 0-1.5s red state, 1.5-3.2s transformation, 3.2-4s green hold\nAudio: subtle uplift tone at transition\nConstraints: no text overlays, no logos, transformation must be clearly readable\nAvoid: muddy color mix, flicker during color transition, distorted UI glyphs",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772306199,
+    "created_at": 1772306116,
+    "error": null,
+    "expires_at": 1772309799,
+    "id": "video_69a33ec43e548190b9384fc056a8e6060c781bd744b8ae03",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 transformation\nPrimary request: Dentist A dashboard transitions from red chaotic metrics to clear green organized metrics\nScene/background: same office desk and monitor, Dentist A foreground profile\nSubject: monitor transformation and Dentist A emotional shift from stress to relief\nAction: red clusters reorganize into clean green pathways while Dentist A posture relaxes and smiles slightly\nCamera: close medium on monitor plus face profile, stable slight push-in\nLighting/mood: clear shift from dim tension to balanced confident light\nColor palette: start red/charcoal, end green/teal/neutral\nStyle/format: stylized CG cinematic realism\nTiming/beats: 0-1.5s red state, 1.5-3.2s transformation, 3.2-4s green hold\nAudio: subtle uplift tone at transition\nConstraints: no text overlays, no logos, transformation must be clearly readable\nAvoid: muddy color mix, flicker during color transition, distorted UI glyphs",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772382304,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a46860baa481989ce45190fec5c49a0862e53eb2522b9f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 cinematic clarity shift\nPrimary request: cinematic dashboard transition from dense, cluttered view to clean, organized view\nScene/background: same office desk and monitor continuity with Dentist A profile\nSubject: dashboard readability improvement and Dentist A expression settling into calm confidence\nAction: complex dashboard elements simplify into clear organized pathways, then hold stable\nCamera: stable close-medium framing with subtle push and composed lock\nLighting/mood: smooth transition from moody low-key to balanced confident light\nColor palette: neutral-charcoal base with controlled teal/green finish accents\nStyle/format: stylized CG cinematic realism consistent with v5 scenes\nTiming/beats: 0-1.5s dense state, 1.5-3.2s simplification, 3.2-4s stable hold\nAudio: soft uplifting ambience\nGlobal invariants: same Dentist A identity, same office geometry, same dashboard visual language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: flicker, unreadable UI, abrupt jumps, overglow",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772382438,
+    "created_at": 1772382304,
+    "error": null,
+    "expires_at": 1772386038,
+    "id": "video_69a46860baa481989ce45190fec5c49a0862e53eb2522b9f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 cinematic clarity shift\nPrimary request: cinematic dashboard transition from dense, cluttered view to clean, organized view\nScene/background: same office desk and monitor continuity with Dentist A profile\nSubject: dashboard readability improvement and Dentist A expression settling into calm confidence\nAction: complex dashboard elements simplify into clear organized pathways, then hold stable\nCamera: stable close-medium framing with subtle push and composed lock\nLighting/mood: smooth transition from moody low-key to balanced confident light\nColor palette: neutral-charcoal base with controlled teal/green finish accents\nStyle/format: stylized CG cinematic realism consistent with v5 scenes\nTiming/beats: 0-1.5s dense state, 1.5-3.2s simplification, 3.2-4s stable hold\nAudio: soft uplifting ambience\nGlobal invariants: same Dentist A identity, same office geometry, same dashboard visual language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: flicker, unreadable UI, abrupt jumps, overglow",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

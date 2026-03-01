@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 06 cinematic business payoff
+Primary request: clear visual proof of improved demand with orderly patient flow outside same clinic
+Scene/background: same clinic exterior continuity in brighter outcome phase
+Subject: Dentist A near entrance and readable adult patient queue
+Action: steady line movement, calm greeting behavior, confident clinic rhythm
+Camera: wide lateral glide with cinematic smoothness and final hero hold
+Lighting/mood: bright trustworthy daylight with controlled warmth, no harsh clipping
+Color palette: clean neutrals with restrained green accents
+Style/format: stylized CG cinematic realism aligned with prior scenes
+Timing/beats: 0-3s reveal queue, 3-6s sustained flow, 6-8s hold
+Audio: natural city ambience with subtle positive lift
+Global invariants: same clinic space, same Dentist A identity, same motion language
+Constraints: under-18 safe, no logos/trademarks, no captions
+Avoid: crowd chaos, clone-looking faces, overlapping silhouette clutter, extra jitter

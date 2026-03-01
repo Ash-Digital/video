@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772304924,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a33a1b9430819195e90c3edfb1ad6c0744d4d1dea61535",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 03 contrast arrival\nPrimary request: Dentist B arrives outside clinic in generic luxury supercar, calm and successful presence\nScene/background: clinic curbside exterior, early evening city ambience\nSubject: Dentist B stepping out of parked metallic graphite supercar near Dentist A\nAction: car glides to stop, Dentist B exits and nods toward Dentist A\nCamera: wide-to-medium lateral move revealing car then Dentist B\nLighting/mood: warmer aspirational light contrast versus previous scenes\nColor palette: charcoal, warm amber, subtle teal highlights\nStyle/format: stylized CG cinematic realism, premium ad quality\nTiming/beats: 0-2s arrival, 2-3s exit vehicle, 3-4s confident acknowledgment\nAudio: soft upscale engine tone then ambient city hush\nConstraints: no visible brand logos, no on-screen text, preserve Dentist B anchor look\nAvoid: trademark-like badges, wheel distortion, abrupt motion blur artifacts",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772304995,
+    "created_at": 1772304924,
+    "error": null,
+    "expires_at": 1772308595,
+    "id": "video_69a33a1b9430819195e90c3edfb1ad6c0744d4d1dea61535",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 03 contrast arrival\nPrimary request: Dentist B arrives outside clinic in generic luxury supercar, calm and successful presence\nScene/background: clinic curbside exterior, early evening city ambience\nSubject: Dentist B stepping out of parked metallic graphite supercar near Dentist A\nAction: car glides to stop, Dentist B exits and nods toward Dentist A\nCamera: wide-to-medium lateral move revealing car then Dentist B\nLighting/mood: warmer aspirational light contrast versus previous scenes\nColor palette: charcoal, warm amber, subtle teal highlights\nStyle/format: stylized CG cinematic realism, premium ad quality\nTiming/beats: 0-2s arrival, 2-3s exit vehicle, 3-4s confident acknowledgment\nAudio: soft upscale engine tone then ambient city hush\nConstraints: no visible brand logos, no on-screen text, preserve Dentist B anchor look\nAvoid: trademark-like badges, wheel distortion, abrupt motion blur artifacts",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

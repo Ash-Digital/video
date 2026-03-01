@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772383721,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a46de9bd988198bac9b91be62ec5b30f0e8dc2639b582d",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, decisive product adoption moment\nPrimary request: dentist returns to his own office, opens Root Data, dashboard shifts from red problem state to green organized state\nScene/background: same original office continuity\nSubject: same dentist now focused and determined\nAction: he loads dashboard, interface transitions from red to green\nCamera: medium close shot on dentist and monitor, controlled push-in\nLighting/mood: tension releases into clarity\nColor palette: red-to-green transition with neutral office tones\nStyle/format: photoreal cinematic realism\nTiming/beats: 0-1.5s load red state, 1.5-3s transition, 3-4s green hold\nAudio: subtle UI tone and uplifting ambience\nConstraints: no text overlays, readable dashboard states\nAvoid: glitchy transition, neon overglow, fake-looking hands",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772383848,
+    "created_at": 1772383721,
+    "error": null,
+    "expires_at": 1772387448,
+    "id": "video_69a46de9bd988198bac9b91be62ec5b30f0e8dc2639b582d",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, decisive product adoption moment\nPrimary request: dentist returns to his own office, opens Root Data, dashboard shifts from red problem state to green organized state\nScene/background: same original office continuity\nSubject: same dentist now focused and determined\nAction: he loads dashboard, interface transitions from red to green\nCamera: medium close shot on dentist and monitor, controlled push-in\nLighting/mood: tension releases into clarity\nColor palette: red-to-green transition with neutral office tones\nStyle/format: photoreal cinematic realism\nTiming/beats: 0-1.5s load red state, 1.5-3s transition, 3-4s green hold\nAudio: subtle UI tone and uplifting ambience\nConstraints: no text overlays, readable dashboard states\nAvoid: glitchy transition, neon overglow, fake-looking hands",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

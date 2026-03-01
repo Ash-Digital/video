@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772384000,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a46f00b5f48193bcf8044f474df7ac000130c522692cd8",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, closing success shot\nPrimary request: dentist gets into his own luxury supercar with lamborghini-style profile beside his friend\nScene/background: clinic exterior at golden hour\nSubject: same two dentists, two matching luxury supercar silhouettes, style-consistent\nAction: dentist steps in, friend in adjacent car, both pull off smoothly\nCamera: low cinematic three-quarter angle, composed hero ending\nLighting/mood: warm premium confidence, grounded not flashy\nColor palette: graphite metallics, warm amber highlights, neutral skin tones\nStyle/format: photoreal cinematic realism\nTiming/beats: 0-2s enter vehicle, 2-6s synchronized pull-off, 6-8s optional hold\nAudio: restrained engine tone, cinematic resolve\nConstraints: no visible logos or badges, no text overlays\nAvoid: excessive motion blur, music-video effects, CGI plastic surfaces",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772384287,
+    "created_at": 1772384000,
+    "error": null,
+    "expires_at": 1772387887,
+    "id": "video_69a46f00b5f48193bcf8044f474df7ac000130c522692cd8",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, closing success shot\nPrimary request: dentist gets into his own luxury supercar with lamborghini-style profile beside his friend\nScene/background: clinic exterior at golden hour\nSubject: same two dentists, two matching luxury supercar silhouettes, style-consistent\nAction: dentist steps in, friend in adjacent car, both pull off smoothly\nCamera: low cinematic three-quarter angle, composed hero ending\nLighting/mood: warm premium confidence, grounded not flashy\nColor palette: graphite metallics, warm amber highlights, neutral skin tones\nStyle/format: photoreal cinematic realism\nTiming/beats: 0-2s enter vehicle, 2-6s synchronized pull-off, 6-8s optional hold\nAudio: restrained engine tone, cinematic resolve\nConstraints: no visible logos or badges, no text overlays\nAvoid: excessive motion blur, music-video effects, CGI plastic surfaces",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

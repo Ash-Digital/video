@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 03 cinematic contrast
+Primary request: Dentist B arrives in a luxury supercar with grounded confidence, not flashy excess
+Scene/background: same clinic exterior continuity at blue-hour/early evening
+Subject: Dentist B and graphite supercar with coherent material response
+Action: smooth arrival, calm exit, concise acknowledgment toward Dentist A
+Camera: wide reveal into medium composition with stable brake settle
+Lighting/mood: warmer than prior scenes, controlled highlights, cinematic restraint
+Color palette: charcoal base, amber accents, subtle teal reflections
+Style/format: stylized CG cinematic realism matching scenes 01-02 grade behavior
+Timing/beats: 0-2s arrival, 2-3.2s exit/acknowledge, 3.2-4s hold
+Audio: restrained premium engine tone and soft city bed
+Global invariants: same Dentist B identity, same car silhouette, same clinic world continuity
+Constraints: under-18 safe, no logos/trademarks, no on-screen text
+Avoid: badge-like details, wheel warp, aggressive blur spikes

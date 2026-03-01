@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 05 transformation continuity (v4 final pass)
+Primary request: deliver the clearest red-to-green transformation as the emotional payoff trigger
+Scene/background: same office desk and monitor continuity with Dentist A profile in frame
+Subject: dashboard state transition and Dentist A expression shift from stress to relief/confidence
+Action: red dashboard structure reorganizes into clean green pathways while Dentist A posture relaxes
+Camera: stable close-medium composition with one subtle push-in and end hold
+Lighting/mood: measured shift from tense low-key to balanced confident light
+Color palette: start deep charcoal and red, end neutral charcoal with clean teal/green accents
+Style/format: stylized CG cinematic realism aligned with scenes 01 and 04 v4
+Timing/beats: 0-1.5s red read, 1.5-3.2s transformation, 3.2-4s confident hold
+Audio: subtle uplift and restrained ambient resolve
+Global invariants: same Dentist A identity, same office geometry, same dashboard design language
+Constraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text
+Avoid: muddy color crossover, flicker during transition, unreadable UI elements

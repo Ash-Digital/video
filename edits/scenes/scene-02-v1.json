@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772304035,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a336a3dc648191b7293b8c0816e1aa053a1e2d9cdaba8c",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 exit beat\nPrimary request: Dentist A leaves office with discouraged posture after seeing bad data\nScene/background: continuous same office to doorway path\nSubject: Dentist A in clinic attire moving from desk toward exit\nAction: he shuts laptop partially, stands, walks to door with slumped shoulders\nCamera: medium follow shot from behind-left, steady slow track\nLighting/mood: dim practical interior lighting, somber tone\nColor palette: charcoal, cool neutral, muted red remnants\nStyle/format: stylized CG cinematic realism\nTiming/beats: 0-1s stand, 1-3s walk, 3-4s door exit beat\nAudio: soft room tone and distant city ambience\nConstraints: no text overlays, maintain identity continuity with anchor Dentist A\nAvoid: foot sliding, body warping, erratic tracking",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772304107,
+    "created_at": 1772304035,
+    "error": null,
+    "expires_at": 1772307707,
+    "id": "video_69a336a3dc648191b7293b8c0816e1aa053a1e2d9cdaba8c",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 exit beat\nPrimary request: Dentist A leaves office with discouraged posture after seeing bad data\nScene/background: continuous same office to doorway path\nSubject: Dentist A in clinic attire moving from desk toward exit\nAction: he shuts laptop partially, stands, walks to door with slumped shoulders\nCamera: medium follow shot from behind-left, steady slow track\nLighting/mood: dim practical interior lighting, somber tone\nColor palette: charcoal, cool neutral, muted red remnants\nStyle/format: stylized CG cinematic realism\nTiming/beats: 0-1s stand, 1-3s walk, 3-4s door exit beat\nAudio: soft room tone and distant city ambience\nConstraints: no text overlays, maintain identity continuity with anchor Dentist A\nAvoid: foot sliding, body warping, erratic tracking",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

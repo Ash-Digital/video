@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 07 success close
+Primary request: Dentist A drives away in generic luxury supercar for aspirational ending
+Scene/background: clinic exterior at warm golden hour, clean street depth
+Subject: Dentist A in metallic graphite supercar, confident composed expression
+Action: Dentist A enters vehicle and drives off smoothly down street
+Camera: low-angle hero three-quarter shot transitioning into slight trailing perspective
+Lighting/mood: warm, premium, triumphant yet grounded
+Color palette: graphite metallic, warm amber, soft teal reflections
+Style/format: stylized CG cinematic realism, premium automotive close
+Timing/beats: 0-1s settle hero frame, 1-3s smooth pull-away, 3-4s clean departure hold
+Audio: refined engine rise and ambient resolve
+Constraints: no brand logos, no text overlays, maintain character continuity
+Avoid: wheel deformation, over-aggressive motion blur, badge-like emblems

@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772385984,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a476c024048190bb2273bc4c71078d0ecfbb8f6f94e85e",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, corrected scene 1\nPrimary request: dentist in a dark office frustrated while looking at a fully red dashboard\nScene/background: very dim dental office at night, monitor is dominant light source\nSubject: dashboard and dentist from behind/over-shoulder; no direct face-to-camera portrait\nAction: dentist leans toward monitor, studies red metrics, frustrated exhale, slight shoulder drop\nCamera: over-shoulder close shot locked on screen and side profile only\nLighting/mood: dark moody realism, red monitor spill on hands and cheek, tense atmosphere\nColor palette: near-black office, deep red dashboard, cool gray shadows\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2.5s dashboard read, 2.5-4s frustration beat and hold\nAudio: low room tone\nConstraints: no logos, no on-screen text overlays, fictional adult only\nAvoid: direct camera stare, center-framed face, bright office lighting, CGI look, shaky motion, unreadable UI",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772386106,
+    "created_at": 1772385984,
+    "error": null,
+    "expires_at": 1772389706,
+    "id": "video_69a476c024048190bb2273bc4c71078d0ecfbb8f6f94e85e",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, corrected scene 1\nPrimary request: dentist in a dark office frustrated while looking at a fully red dashboard\nScene/background: very dim dental office at night, monitor is dominant light source\nSubject: dashboard and dentist from behind/over-shoulder; no direct face-to-camera portrait\nAction: dentist leans toward monitor, studies red metrics, frustrated exhale, slight shoulder drop\nCamera: over-shoulder close shot locked on screen and side profile only\nLighting/mood: dark moody realism, red monitor spill on hands and cheek, tense atmosphere\nColor palette: near-black office, deep red dashboard, cool gray shadows\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2.5s dashboard read, 2.5-4s frustration beat and hold\nAudio: low room tone\nConstraints: no logos, no on-screen text overlays, fictional adult only\nAvoid: direct camera stare, center-framed face, bright office lighting, CGI look, shaky motion, unreadable UI",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

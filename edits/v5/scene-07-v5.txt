@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 07 cinematic closing
+Primary request: composed, premium ending with Dentist A departing confidently in same supercar
+Scene/background: same clinic exterior continuity at warm golden hour
+Subject: Dentist A in graphite supercar, confident and grounded final image
+Action: hero settle, smooth pull-away, elegant exit hold
+Camera: low three-quarter hero angle to subtle trailing perspective with stable lock
+Lighting/mood: warm confident highlights, preserved shadow detail, cinematic finish
+Color palette: graphite, amber warmth, soft teal reflections
+Style/format: stylized CG cinematic realism matching entire v5 set
+Timing/beats: 0-1s establish, 1-3s controlled acceleration, 3-4s hold
+Audio: restrained engine rise and gentle ambient resolve
+Global invariants: same Dentist A, same car silhouette, same clinic world continuity
+Constraints: under-18 safe, no logos/trademarks, no on-screen text
+Avoid: aggressive motion blur, badge-like emblems, acceleration stutter, camera jitter

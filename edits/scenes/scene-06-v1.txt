@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 06 business payoff
+Primary request: exterior of dental clinic with clearly increased patient line and efficient positive atmosphere
+Scene/background: same clinic exterior in bright clean daytime tone
+Subject: Dentist A near entrance greeting arriving patients, visible line of multiple diverse adult patients
+Action: steady flow of patients forming an orderly queue toward clinic door
+Camera: wide establishing shot with gentle lateral glide
+Lighting/mood: bright, optimistic, trustworthy
+Color palette: neutral light tones with controlled green accents
+Style/format: stylized CG cinematic realism, commercial polish
+Timing/beats: 0-3s reveal queue growth, 3-6s sustained flow, 6-8s confident clinic hero hold
+Audio: lively but restrained city ambience
+Constraints: no captions, no logos, patient movement orderly and readable
+Avoid: crowd chaos, repeated clone faces, jittery background extras

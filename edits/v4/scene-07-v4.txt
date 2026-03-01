@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 07 payoff anchor (v4 cohesion pass)
+Primary request: deliver a cohesive success-phase ending with Dentist A departing confidently in the same luxury supercar
+Scene/background: same clinic exterior continuity at warm golden hour, clean depth and readable street perspective
+Subject: Dentist A in metallic graphite supercar, premium but grounded finish
+Action: brief hero settle, smooth pull-away, clean final departure hold
+Camera: low three-quarter hero angle transitioning to a subtle trailing perspective with stable lock
+Lighting/mood: bright confident outcome tone with controlled warm highlights and clean shadow detail
+Color palette: graphite metallic, warm amber accents, soft teal reflections
+Style/format: stylized CG cinematic realism consistent with scenes 01 and 04
+Timing/beats: 0-1s hero establish, 1-3s controlled acceleration, 3-4s composed exit hold
+Audio: restrained premium engine tone with gentle ambient resolve
+Global invariants: same Dentist A identity, same supercar silhouette, same clinic world continuity
+Constraints: under-18 safe, fictional people only, no logos/trademarks, no text overlays
+Avoid: over-aggressive blur, badge-like emblems, acceleration stutter, camera jitter

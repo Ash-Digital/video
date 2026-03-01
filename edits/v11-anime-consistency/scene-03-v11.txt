@@ -1,0 +1,13 @@
+Use case: 30-second dental trailer, anime consistency pass
+Primary request: dentist returns to office and dashboard transitions from red to green
+Scene/background: same original office, same monitor position and desk layout
+Subject: same dentist, focused then relieved
+Action: dashboard loads red, reorganizes to green, posture relaxes
+Camera: medium close on dentist and monitor with subtle controlled push-in
+Lighting/mood: tension releasing into clarity with clean cel-shaded highlights
+Color palette: red-to-green transition with graphite neutrals and teal accents
+Style/format: high-end 2D anime feature film, hand-drawn linework, cel shading, consistent line weight, painterly 2D backgrounds
+Timing/beats: 0-1.5s red state, 1.5-3s transition, 3-4s green hold
+Audio: restrained UI tone and positive ambience
+Constraints: readable dashboard before/after states, no text overlays
+Avoid: photoreal rendering, live-action lighting, 3D plastic look, overglow, style switching

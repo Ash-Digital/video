@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 05 timing polish
+Primary request: same shot, smooth transformation curve and final hold timing only
+Scene/background: unchanged
+Subject: unchanged
+Action: same red-to-green transition with cleaner easing
+Camera: unchanged
+Lighting/mood: unchanged
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: same beats with smoother mid-transition cadence
+Audio: unchanged
+Constraints: no framing change; timing polish only
+Avoid: abrupt color jumps, end-frame drift

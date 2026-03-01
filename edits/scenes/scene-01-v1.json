@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772303187,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a333535e10819380020b1d81ef728709b65c7e59703571",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 problem setup\nPrimary request: close-up of a dental analytics dashboard dominated by red warning states while Dentist A appears frustrated\nScene/background: same anchor office environment at night, monitor on desk, tense atmosphere\nSubject: monitor with red charts and alerts, Dentist A reflected and partially visible beside screen\nAction: Dentist A leans in, exhales in frustration, slight head drop\nCamera: tight close-up on monitor with shallow depth, subtle uneasy micro push-in\nLighting/mood: low-key, cool shadows with red dashboard glow on face\nColor palette: deep charcoal, warning red, muted steel gray\nStyle/format: stylized CG cinematic realism, high detail screen elements\nTiming/beats: 0-2s inspect red dashboard, 2-4s frustration beat\nAudio: subtle low tension hum\nConstraints: no logos, no on-screen text captions, clear visual red-problem signal\nAvoid: unreadable UI clutter, screen flicker artifacts, chaotic camera motion",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772303363,
+    "created_at": 1772303187,
+    "error": null,
+    "expires_at": 1772306963,
+    "id": "video_69a333535e10819380020b1d81ef728709b65c7e59703571",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 problem setup\nPrimary request: close-up of a dental analytics dashboard dominated by red warning states while Dentist A appears frustrated\nScene/background: same anchor office environment at night, monitor on desk, tense atmosphere\nSubject: monitor with red charts and alerts, Dentist A reflected and partially visible beside screen\nAction: Dentist A leans in, exhales in frustration, slight head drop\nCamera: tight close-up on monitor with shallow depth, subtle uneasy micro push-in\nLighting/mood: low-key, cool shadows with red dashboard glow on face\nColor palette: deep charcoal, warning red, muted steel gray\nStyle/format: stylized CG cinematic realism, high detail screen elements\nTiming/beats: 0-2s inspect red dashboard, 2-4s frustration beat\nAudio: subtle low tension hum\nConstraints: no logos, no on-screen text captions, clear visual red-problem signal\nAvoid: unreadable UI clutter, screen flicker artifacts, chaotic camera motion",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

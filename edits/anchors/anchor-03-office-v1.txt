@@ -1,0 +1,13 @@
+Use case: continuity anchor frame for 30-second Root Data trailer
+Primary request: establish the exact dental office environment used across problem and solution scenes
+Scene/background: modern dental office with desk, widescreen monitor, dental tools organized, glass partition, subtle city light outside
+Subject: office environment only, no characters
+Action: tiny ambient movement from monitor glow and dust motes only
+Camera: medium-wide interior establishing shot, slightly angled toward desk monitor, locked camera
+Lighting/mood: low-key cinematic base with controllable practical lights
+Color palette: deep charcoal, steel gray, muted red practical accents
+Style/format: stylized CG realism, filmic depth, consistent environment anchor
+Timing/beats: static hold for 4 seconds
+Audio: none
+Constraints: no logos, no text overlays, keep layout readable for reuse
+Avoid: cluttered prop noise, inconsistent desk geometry, flicker

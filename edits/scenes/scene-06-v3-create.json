@@ -1,0 +1,15 @@
+{
+  "completed_at": null,
+  "created_at": 1772307305,
+  "error": null,
+  "expires_at": null,
+  "id": "video_69a34369ae3881938e027242a53ca4ee0d30a963b2f58d36",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 0,
+  "prompt": "Use case: 30-second Root Data trailer, scene 06 timing polish\nPrimary request: same shot, smooth crowd cadence and camera settle timing only\nScene/background: unchanged\nSubject: unchanged\nAction: same queue movement with cleaner rhythm\nCamera: same lateral glide with gentle final lock\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve reveal-flow-hold beats, polish cadence only\nAudio: unchanged\nConstraints: no composition change; timing polish only\nAvoid: cadence jitter, abrupt stop on final hold",
+  "remixed_from_video_id": "video_69a342f1bba8819197fdcbb3417169bd011e613e4704ef27",
+  "seconds": "8",
+  "size": "1280x720",
+  "status": "queued"
+}

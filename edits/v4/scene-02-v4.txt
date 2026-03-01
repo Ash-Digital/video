@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 02 tone continuity (v4 final pass)
+Primary request: continue the problem-phase mood as Dentist A exits the office after reviewing poor dashboard performance
+Scene/background: same continuity office layout and doorway path as scene 01
+Subject: Dentist A maintaining the same identity, wardrobe, and body language progression
+Action: closes workstation, stands, walks toward doorway with restrained discouraged posture, then exits frame
+Camera: one stable medium follow from behind-left with smooth cadence and clean end hold
+Lighting/mood: low-key practical interior light with controlled doorway edge separation
+Color palette: deep charcoal, cool neutrals, muted residual red accents
+Style/format: stylized CG cinematic realism consistent with scene 01 v4
+Timing/beats: 0-1s stand decision, 1-3.2s walk, 3.2-4s exit hold
+Audio: restrained room tone and distant exterior ambience
+Global invariants: same Dentist A identity, same office geometry, same camera smoothness language
+Constraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text
+Avoid: foot sliding, gait jitter, doorway highlight clipping, camera wobble

@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 06 timing polish
+Primary request: same shot, smooth crowd cadence and camera settle timing only
+Scene/background: unchanged
+Subject: unchanged
+Action: same queue movement with cleaner rhythm
+Camera: same lateral glide with gentle final lock
+Lighting/mood: unchanged
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: preserve reveal-flow-hold beats, polish cadence only
+Audio: unchanged
+Constraints: no composition change; timing polish only
+Avoid: cadence jitter, abrupt stop on final hold

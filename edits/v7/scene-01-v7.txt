@@ -1,0 +1,14 @@
+Use case: 30-second dental business trailer, opening problem shot (tight realism pass)
+Primary request: show struggling practice through a red dashboard and subtle frustrated body language, without direct face-to-camera framing
+Scene/background: same private dental office at night, monitor as practical key light
+Subject: dashboard first; dentist visible only as over-shoulder presence, partial profile, reflection, and hands
+Action: dentist reviews red metrics, one exhale, slight head drop, brief still hold
+Camera: over-shoulder close composition, no portrait framing, no direct eye contact to camera
+Lighting/mood: natural low-key office realism, controlled monitor spill, no stylized glam
+Color palette: charcoal, restrained warning red, cool gray neutrals
+Style/format: photoreal live-action realism
+Timing/beats: 0-2s dashboard readability, 2-4s restrained frustration beat
+Audio: low room ambience
+Continuity: same Dentist A identity via reflection, hands, wardrobe, and office continuity
+Constraints: under-18 safe, fictional adults only, no logos, no on-screen text
+Avoid: direct camera stare, center-framed face portrait, CGI/cartoon look, flicker, unreadable UI, shaky movement

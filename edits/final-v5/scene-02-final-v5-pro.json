@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772381506,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a46541984c8193b351be6c980174cb0c8142a0aebb5b96",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 cinematic continuation\nPrimary request: Dentist A exits office with quiet disappointment, preserving scene 01 mood\nScene/background: same office path and doorway continuity\nSubject: Dentist A body language progression from stress toward decision\nAction: closes workstation, stands, measured walk to doorway, exits frame\nCamera: controlled medium follow from rear three-quarter angle, smooth cadence\nLighting/mood: low-key interior with subtle doorway separation, emotionally restrained\nColor palette: charcoal, cool neutrals, muted red residue\nStyle/format: stylized CG cinematic realism with consistent tonal response\nTiming/beats: 0-1s decision beat, 1-3.2s walk, 3.2-4s exit hold\nAudio: room tone and distant exterior ambience\nGlobal invariants: same Dentist A, same office geometry, same motion grammar\nConstraints: under-18 safe, no logos/trademarks, no captions\nAvoid: gait jitter, foot sliding, clipped highlights",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772381648,
+    "created_at": 1772381506,
+    "error": null,
+    "expires_at": 1772385248,
+    "id": "video_69a46541984c8193b351be6c980174cb0c8142a0aebb5b96",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 cinematic continuation\nPrimary request: Dentist A exits office with quiet disappointment, preserving scene 01 mood\nScene/background: same office path and doorway continuity\nSubject: Dentist A body language progression from stress toward decision\nAction: closes workstation, stands, measured walk to doorway, exits frame\nCamera: controlled medium follow from rear three-quarter angle, smooth cadence\nLighting/mood: low-key interior with subtle doorway separation, emotionally restrained\nColor palette: charcoal, cool neutrals, muted red residue\nStyle/format: stylized CG cinematic realism with consistent tonal response\nTiming/beats: 0-1s decision beat, 1-3.2s walk, 3.2-4s exit hold\nAudio: room tone and distant exterior ambience\nGlobal invariants: same Dentist A, same office geometry, same motion grammar\nConstraints: under-18 safe, no logos/trademarks, no captions\nAvoid: gait jitter, foot sliding, clipped highlights",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

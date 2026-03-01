@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772380120,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a45fd87f688190bc5310ed3e5891200d541cd4b502ed58",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 tone continuity (v4 final pass)\nPrimary request: continue the problem-phase mood as Dentist A exits the office after reviewing poor dashboard performance\nScene/background: same continuity office layout and doorway path as scene 01\nSubject: Dentist A maintaining the same identity, wardrobe, and body language progression\nAction: closes workstation, stands, walks toward doorway with restrained discouraged posture, then exits frame\nCamera: one stable medium follow from behind-left with smooth cadence and clean end hold\nLighting/mood: low-key practical interior light with controlled doorway edge separation\nColor palette: deep charcoal, cool neutrals, muted residual red accents\nStyle/format: stylized CG cinematic realism consistent with scene 01 v4\nTiming/beats: 0-1s stand decision, 1-3.2s walk, 3.2-4s exit hold\nAudio: restrained room tone and distant exterior ambience\nGlobal invariants: same Dentist A identity, same office geometry, same camera smoothness language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: foot sliding, gait jitter, doorway highlight clipping, camera wobble",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772380253,
+    "created_at": 1772380120,
+    "error": null,
+    "expires_at": 1772383853,
+    "id": "video_69a45fd87f688190bc5310ed3e5891200d541cd4b502ed58",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 02 tone continuity (v4 final pass)\nPrimary request: continue the problem-phase mood as Dentist A exits the office after reviewing poor dashboard performance\nScene/background: same continuity office layout and doorway path as scene 01\nSubject: Dentist A maintaining the same identity, wardrobe, and body language progression\nAction: closes workstation, stands, walks toward doorway with restrained discouraged posture, then exits frame\nCamera: one stable medium follow from behind-left with smooth cadence and clean end hold\nLighting/mood: low-key practical interior light with controlled doorway edge separation\nColor palette: deep charcoal, cool neutrals, muted residual red accents\nStyle/format: stylized CG cinematic realism consistent with scene 01 v4\nTiming/beats: 0-1s stand decision, 1-3.2s walk, 3.2-4s exit hold\nAudio: restrained room tone and distant exterior ambience\nGlobal invariants: same Dentist A identity, same office geometry, same camera smoothness language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: foot sliding, gait jitter, doorway highlight clipping, camera wobble",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

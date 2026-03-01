@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772307719,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a3450758348191b844b05eb25c6d7504e567a60b53eadf",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 success close\nPrimary request: Dentist A drives away in generic luxury supercar for aspirational ending\nScene/background: clinic exterior at warm golden hour, clean street depth\nSubject: Dentist A in metallic graphite supercar, confident composed expression\nAction: Dentist A enters vehicle and drives off smoothly down street\nCamera: low-angle hero three-quarter shot transitioning into slight trailing perspective\nLighting/mood: warm, premium, triumphant yet grounded\nColor palette: graphite metallic, warm amber, soft teal reflections\nStyle/format: stylized CG cinematic realism, premium automotive close\nTiming/beats: 0-1s settle hero frame, 1-3s smooth pull-away, 3-4s clean departure hold\nAudio: refined engine rise and ambient resolve\nConstraints: no brand logos, no text overlays, maintain character continuity\nAvoid: wheel deformation, over-aggressive motion blur, badge-like emblems",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772307804,
+    "created_at": 1772307719,
+    "error": null,
+    "expires_at": 1772311404,
+    "id": "video_69a3450758348191b844b05eb25c6d7504e567a60b53eadf",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 success close\nPrimary request: Dentist A drives away in generic luxury supercar for aspirational ending\nScene/background: clinic exterior at warm golden hour, clean street depth\nSubject: Dentist A in metallic graphite supercar, confident composed expression\nAction: Dentist A enters vehicle and drives off smoothly down street\nCamera: low-angle hero three-quarter shot transitioning into slight trailing perspective\nLighting/mood: warm, premium, triumphant yet grounded\nColor palette: graphite metallic, warm amber, soft teal reflections\nStyle/format: stylized CG cinematic realism, premium automotive close\nTiming/beats: 0-1s settle hero frame, 1-3s smooth pull-away, 3-4s clean departure hold\nAudio: refined engine rise and ambient resolve\nConstraints: no brand logos, no text overlays, maintain character continuity\nAvoid: wheel deformation, over-aggressive motion blur, badge-like emblems",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

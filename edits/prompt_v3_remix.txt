@@ -1,0 +1,14 @@
+Use case: 30-second brand trailer, opening hook shot
+Primary request: same shot and framing, increase geometric data clarity only
+Scene/background: unchanged dark neutral studio void
+Subject: unchanged root-and-data silhouette
+Action: network branches resolve into cleaner straight-line segments with subtle node pulses
+Camera: unchanged locked medium-wide with subtle push-in
+Lighting/mood: unchanged low-key dramatic, crisp highlights on node intersections
+Color palette: unchanged #0E1116, #EAF0F6, #22C7D6, #6BE3C3
+Style/format: unchanged polished motion-graphics realism
+Timing/beats: preserve same beat timing as previous version
+Audio: unchanged ambient pulse
+Text (verbatim): "Root Data"
+Constraints: keep the same shot, scale, and duration; change only network geometry clarity
+Avoid: organic vine-like randomness, cluttered branch intersections, shimmer artifacts

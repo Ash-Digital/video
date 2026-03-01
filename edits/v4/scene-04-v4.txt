@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 04 inflection anchor (v4 cohesion pass)
+Primary request: show the clear turning point where Dentist B introduces Root Data to Dentist A
+Scene/background: same continuity office environment, brighter than scenes 01-02 but still cinematic
+Subject: Dentist A and Dentist B at desk with clean structured green/teal dashboard visible
+Action: Dentist B gives one clear gesture to the screen, Dentist A registers understanding and calm focus
+Camera: medium two-shot with one gentle forward move, stable end hold
+Lighting/mood: balanced transition lighting, reduced contrast from problem phase, hopeful but grounded
+Color palette: charcoal base with controlled teal/green accents and neutral skin tones
+Style/format: stylized CG cinematic realism matching scene 01 rendering characteristics
+Timing/beats: 0-1.8s reveal, 1.8-3.2s gesture and reaction, 3.2-4s compositional hold
+Audio: subtle tonal lift, restrained ambience
+Global invariants: same Dentist A/B identities, same office geometry, same dashboard visual grammar
+Constraints: under-18 safe, fictional people only, no logos/trademarks, no captions
+Avoid: screen glare bloom, hand deformation, abrupt motion changes

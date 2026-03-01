@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772305716,
+  "created_at": 1772305532,
+  "error": null,
+  "expires_at": 1772309316,
+  "id": "video_69a33c7c18c08193a2fd581e2de12eff0dc6d9ae188c34a3",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second Root Data trailer, scene 04 readability refinement\nPrimary request: same shot, improve screen legibility and hand gesture clarity only\nScene/background: unchanged\nSubject: same two-character composition and same screen\nAction: same gesture and reaction\nCamera: unchanged medium two-shot\nLighting/mood: slightly reduced glare on display\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: unchanged\nAudio: unchanged\nConstraints: keep blocking identical; modify clarity only\nAvoid: display bloom, finger warping",
+  "remixed_from_video_id": "video_69a33c315d3c8193a7c64b270db9e33c079e8a3bc65f70e5",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "completed"
+}

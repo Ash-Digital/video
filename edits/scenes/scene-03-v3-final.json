@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772305258,
+  "created_at": 1772305081,
+  "error": null,
+  "expires_at": 1772308858,
+  "id": "video_69a33ab9bfe081909d91e597be6c377f0bb670c622b844aa",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second Root Data trailer, scene 03 timing polish\nPrimary request: same shot, smooth car stop and exit timing only\nScene/background: unchanged\nSubject: unchanged\nAction: unchanged arrival beat with cleaner brake-to-stop easing\nCamera: same move with steadier final settle\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve beats, polish motion timing only\nAudio: unchanged\nConstraints: no composition changes; timing polish only\nAvoid: stop jitter, pop-in artifacts around door motion",
+  "remixed_from_video_id": "video_69a33a69c9088190bf6bfb77d04b6f4905bfe1181fcba323",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "completed"
+}

@@ -1,0 +1,13 @@
+Use case: continuity anchor frame for 30-second Root Data trailer
+Primary request: stylized CG male dentist friend in his late-30s, confident and approachable, identity anchor
+Scene/background: clinic parking frontage at golden hour with soft urban background blur
+Subject: Dentist B, medium brown hair neatly styled, subtle stubble, black tailored jacket over dental scrubs, confident half-smile
+Action: minimal idle movement only
+Camera: chest-up portrait, eye level, 50mm look, locked shot
+Lighting/mood: warm edge light and balanced soft key, aspirational premium tone
+Color palette: deep charcoal, warm amber highlights, muted teal accents
+Style/format: stylized CG realism, consistent with Dentist A art direction
+Timing/beats: hold clean composition for 4 seconds
+Audio: none
+Constraints: under-18 safe, fictional character, no logos, no on-screen text
+Avoid: identity drift, facial asymmetry jumps, jitter

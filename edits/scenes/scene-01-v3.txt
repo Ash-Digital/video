@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 01 timing polish
+Primary request: same shot and composition, smooth micro camera move and settle timing only
+Scene/background: unchanged
+Subject: unchanged
+Action: unchanged frustration beat
+Camera: same push-in but with cleaner easing and stable end lock
+Lighting/mood: unchanged
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: preserve beats, improve motion smoothness only
+Audio: unchanged
+Constraints: keep all visual elements and acting the same; change only camera timing polish
+Avoid: acceleration jitter, end-frame drift

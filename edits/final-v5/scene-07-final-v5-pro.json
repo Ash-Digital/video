@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772382711,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a469f79af4819895d00f5f78f5c1450acb99715d02c325",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 cinematic closing\nPrimary request: composed, premium ending with Dentist A departing confidently in same supercar\nScene/background: same clinic exterior continuity at warm golden hour\nSubject: Dentist A in graphite supercar, confident and grounded final image\nAction: hero settle, smooth pull-away, elegant exit hold\nCamera: low three-quarter hero angle to subtle trailing perspective with stable lock\nLighting/mood: warm confident highlights, preserved shadow detail, cinematic finish\nColor palette: graphite, amber warmth, soft teal reflections\nStyle/format: stylized CG cinematic realism matching entire v5 set\nTiming/beats: 0-1s establish, 1-3s controlled acceleration, 3-4s hold\nAudio: restrained engine rise and gentle ambient resolve\nGlobal invariants: same Dentist A, same car silhouette, same clinic world continuity\nConstraints: under-18 safe, no logos/trademarks, no on-screen text\nAvoid: aggressive motion blur, badge-like emblems, acceleration stutter, camera jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772382867,
+    "created_at": 1772382711,
+    "error": null,
+    "expires_at": 1772386467,
+    "id": "video_69a469f79af4819895d00f5f78f5c1450acb99715d02c325",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 07 cinematic closing\nPrimary request: composed, premium ending with Dentist A departing confidently in same supercar\nScene/background: same clinic exterior continuity at warm golden hour\nSubject: Dentist A in graphite supercar, confident and grounded final image\nAction: hero settle, smooth pull-away, elegant exit hold\nCamera: low three-quarter hero angle to subtle trailing perspective with stable lock\nLighting/mood: warm confident highlights, preserved shadow detail, cinematic finish\nColor palette: graphite, amber warmth, soft teal reflections\nStyle/format: stylized CG cinematic realism matching entire v5 set\nTiming/beats: 0-1s establish, 1-3s controlled acceleration, 3-4s hold\nAudio: restrained engine rise and gentle ambient resolve\nGlobal invariants: same Dentist A, same car silhouette, same clinic world continuity\nConstraints: under-18 safe, no logos/trademarks, no on-screen text\nAvoid: aggressive motion blur, badge-like emblems, acceleration stutter, camera jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

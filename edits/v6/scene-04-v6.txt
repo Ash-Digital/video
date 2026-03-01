@@ -1,0 +1,13 @@
+Use case: 30-second dental business trailer, business payoff proof
+Primary request: dentist looks out from his office and sees patients lining up
+Scene/background: clinic exterior visible through window or doorway line
+Subject: same dentist in foreground, queue of adult patients outside
+Action: he looks out, realizes demand is up, subtle relieved smile
+Camera: from behind dentist to exterior reveal, gentle move then hold
+Lighting/mood: bright, hopeful, credible
+Color palette: clean daylight neutrals with subtle green accents
+Style/format: photoreal live-action cinematic realism
+Timing/beats: 0-2s reveal line, 2-4s reaction hold
+Audio: natural street ambience and soft positive underscore
+Constraints: orderly realistic queue, no logos, no text overlays
+Avoid: duplicated faces, crowd chaos, overacted reaction

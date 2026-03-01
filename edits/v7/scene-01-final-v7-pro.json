@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772384765,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a471fda38c8198a6db8431303a91a20e8cbadfeda896d2",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot (tight realism pass)\nPrimary request: show struggling practice through a red dashboard and subtle frustrated body language, without direct face-to-camera framing\nScene/background: same private dental office at night, monitor as practical key light\nSubject: dashboard first; dentist visible only as over-shoulder presence, partial profile, reflection, and hands\nAction: dentist reviews red metrics, one exhale, slight head drop, brief still hold\nCamera: over-shoulder close composition, no portrait framing, no direct eye contact to camera\nLighting/mood: natural low-key office realism, controlled monitor spill, no stylized glam\nColor palette: charcoal, restrained warning red, cool gray neutrals\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2s dashboard readability, 2-4s restrained frustration beat\nAudio: low room ambience\nContinuity: same Dentist A identity via reflection, hands, wardrobe, and office continuity\nConstraints: under-18 safe, fictional adults only, no logos, no on-screen text\nAvoid: direct camera stare, center-framed face portrait, CGI/cartoon look, flicker, unreadable UI, shaky movement",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772384891,
+    "created_at": 1772384765,
+    "error": null,
+    "expires_at": 1772388491,
+    "id": "video_69a471fda38c8198a6db8431303a91a20e8cbadfeda896d2",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot (tight realism pass)\nPrimary request: show struggling practice through a red dashboard and subtle frustrated body language, without direct face-to-camera framing\nScene/background: same private dental office at night, monitor as practical key light\nSubject: dashboard first; dentist visible only as over-shoulder presence, partial profile, reflection, and hands\nAction: dentist reviews red metrics, one exhale, slight head drop, brief still hold\nCamera: over-shoulder close composition, no portrait framing, no direct eye contact to camera\nLighting/mood: natural low-key office realism, controlled monitor spill, no stylized glam\nColor palette: charcoal, restrained warning red, cool gray neutrals\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2s dashboard readability, 2-4s restrained frustration beat\nAudio: low room ambience\nContinuity: same Dentist A identity via reflection, hands, wardrobe, and office continuity\nConstraints: under-18 safe, fictional adults only, no logos, no on-screen text\nAvoid: direct camera stare, center-framed face portrait, CGI/cartoon look, flicker, unreadable UI, shaky movement",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

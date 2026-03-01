@@ -1,0 +1,13 @@
+Use case: 30-second dental trailer, anime consistency pass
+Primary request: over-the-shoulder dentist staring at a dashboard that is a sea of red, clearly frustrated
+Scene/background: dark dental office at night, monitor dominant, same office geometry across trailer
+Subject: dentist seen from behind and side contour only; monitor and hands in frame
+Action: dentist leans in, scans red metrics, exhales, shoulders drop slightly
+Camera: strict over-the-shoulder close framing, locked monitor priority, no direct face-to-camera
+Lighting/mood: tense low-key scene with red monitor spill and clean cel-shaded shadow planes
+Color palette: near-black, deep crimson, steel gray
+Style/format: high-end 2D anime feature film, hand-drawn linework, cel shading, consistent line weight, painterly 2D backgrounds
+Timing/beats: 0-2.5s dashboard read, 2.5-4s frustration hold
+Audio: low room tone
+Constraints: same dentist identity across scenes, no logos, no text overlays, fictional adult only
+Avoid: photoreal skin texture, live-action lighting, 3D CGI plastic surfaces, camera noise grain, center portrait framing, shaky motion, style switching

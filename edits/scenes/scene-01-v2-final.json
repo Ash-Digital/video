@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772303548,
+  "created_at": 1772303414,
+  "error": null,
+  "expires_at": 1772307148,
+  "id": "video_69a33436ac7881908e29de64fd4071b203040c15cdba2f37",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second Root Data trailer, scene 01 refinement\nPrimary request: same shot and composition, improve visual clarity only\nScene/background: unchanged office and lighting\nSubject: same monitor and same stylized fictional dentist character\nAction: same motion, hold final expression briefly for readability\nCamera: unchanged close-up with subtle push-in\nLighting/mood: slight contrast improvement for readability\nColor palette: unchanged\nStyle/format: unchanged stylized CG cinematic realism\nTiming/beats: unchanged\nAudio: unchanged\nConstraints: family-friendly, under-18 safe, no violence, no logos, no text overlays\nAvoid: flicker, unreadable UI, highlight clipping",
+  "remixed_from_video_id": "video_69a333535e10819380020b1d81ef728709b65c7e59703571",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "completed"
+}

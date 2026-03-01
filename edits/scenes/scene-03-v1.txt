@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 03 contrast arrival
+Primary request: Dentist B arrives outside clinic in generic luxury supercar, calm and successful presence
+Scene/background: clinic curbside exterior, early evening city ambience
+Subject: Dentist B stepping out of parked metallic graphite supercar near Dentist A
+Action: car glides to stop, Dentist B exits and nods toward Dentist A
+Camera: wide-to-medium lateral move revealing car then Dentist B
+Lighting/mood: warmer aspirational light contrast versus previous scenes
+Color palette: charcoal, warm amber, subtle teal highlights
+Style/format: stylized CG cinematic realism, premium ad quality
+Timing/beats: 0-2s arrival, 2-3s exit vehicle, 3-4s confident acknowledgment
+Audio: soft upscale engine tone then ambient city hush
+Constraints: no visible brand logos, no on-screen text, preserve Dentist B anchor look
+Avoid: trademark-like badges, wheel distortion, abrupt motion blur artifacts

@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772302795,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a331cbc574819897596418ef9fd13709a1c2179f31b430",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: continuity anchor frame for 30-second Root Data trailer\nPrimary request: stylized CG male dentist friend in his late-30s, confident and approachable, identity anchor\nScene/background: clinic parking frontage at golden hour with soft urban background blur\nSubject: Dentist B, medium brown hair neatly styled, subtle stubble, black tailored jacket over dental scrubs, confident half-smile\nAction: minimal idle movement only\nCamera: chest-up portrait, eye level, 50mm look, locked shot\nLighting/mood: warm edge light and balanced soft key, aspirational premium tone\nColor palette: deep charcoal, warm amber highlights, muted teal accents\nStyle/format: stylized CG realism, consistent with Dentist A art direction\nTiming/beats: hold clean composition for 4 seconds\nAudio: none\nConstraints: under-18 safe, fictional character, no logos, no on-screen text\nAvoid: identity drift, facial asymmetry jumps, jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772302864,
+    "created_at": 1772302795,
+    "error": null,
+    "expires_at": 1772306464,
+    "id": "video_69a331cbc574819897596418ef9fd13709a1c2179f31b430",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: continuity anchor frame for 30-second Root Data trailer\nPrimary request: stylized CG male dentist friend in his late-30s, confident and approachable, identity anchor\nScene/background: clinic parking frontage at golden hour with soft urban background blur\nSubject: Dentist B, medium brown hair neatly styled, subtle stubble, black tailored jacket over dental scrubs, confident half-smile\nAction: minimal idle movement only\nCamera: chest-up portrait, eye level, 50mm look, locked shot\nLighting/mood: warm edge light and balanced soft key, aspirational premium tone\nColor palette: deep charcoal, warm amber highlights, muted teal accents\nStyle/format: stylized CG realism, consistent with Dentist A art direction\nTiming/beats: hold clean composition for 4 seconds\nAudio: none\nConstraints: under-18 safe, fictional character, no logos, no on-screen text\nAvoid: identity drift, facial asymmetry jumps, jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

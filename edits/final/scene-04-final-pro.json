@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772305840,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a33db02b988190a17ddf9dcea48a1209c06e4ffc4edb5b",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 timing polish\nPrimary request: same shot, improve gesture-to-reaction timing only\nScene/background: unchanged\nSubject: unchanged\nAction: Dentist B gesture lands earlier, Dentist A reaction holds cleaner\nCamera: unchanged dolly-in path\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve story beats, polish timing rhythm only\nAudio: unchanged\nConstraints: same composition and motion path; timing polish only\nAvoid: reaction snap cuts, micro jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772305971,
+    "created_at": 1772305840,
+    "error": null,
+    "expires_at": 1772309571,
+    "id": "video_69a33db02b988190a17ddf9dcea48a1209c06e4ffc4edb5b",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 timing polish\nPrimary request: same shot, improve gesture-to-reaction timing only\nScene/background: unchanged\nSubject: unchanged\nAction: Dentist B gesture lands earlier, Dentist A reaction holds cleaner\nCamera: unchanged dolly-in path\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve story beats, polish timing rhythm only\nAudio: unchanged\nConstraints: same composition and motion path; timing polish only\nAvoid: reaction snap cuts, micro jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

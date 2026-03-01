@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772382442,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a468e9b8688191aa11c1e6f728e55e098279248c5e8df9",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 06 cinematic business payoff\nPrimary request: clear visual proof of improved demand with orderly patient flow outside same clinic\nScene/background: same clinic exterior continuity in brighter outcome phase\nSubject: Dentist A near entrance and readable adult patient queue\nAction: steady line movement, calm greeting behavior, confident clinic rhythm\nCamera: wide lateral glide with cinematic smoothness and final hero hold\nLighting/mood: bright trustworthy daylight with controlled warmth, no harsh clipping\nColor palette: clean neutrals with restrained green accents\nStyle/format: stylized CG cinematic realism aligned with prior scenes\nTiming/beats: 0-3s reveal queue, 3-6s sustained flow, 6-8s hold\nAudio: natural city ambience with subtle positive lift\nGlobal invariants: same clinic space, same Dentist A identity, same motion language\nConstraints: under-18 safe, no logos/trademarks, no captions\nAvoid: crowd chaos, clone-looking faces, overlapping silhouette clutter, extra jitter",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772382708,
+    "created_at": 1772382442,
+    "error": null,
+    "expires_at": 1772386308,
+    "id": "video_69a468e9b8688191aa11c1e6f728e55e098279248c5e8df9",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 06 cinematic business payoff\nPrimary request: clear visual proof of improved demand with orderly patient flow outside same clinic\nScene/background: same clinic exterior continuity in brighter outcome phase\nSubject: Dentist A near entrance and readable adult patient queue\nAction: steady line movement, calm greeting behavior, confident clinic rhythm\nCamera: wide lateral glide with cinematic smoothness and final hero hold\nLighting/mood: bright trustworthy daylight with controlled warmth, no harsh clipping\nColor palette: clean neutrals with restrained green accents\nStyle/format: stylized CG cinematic realism aligned with prior scenes\nTiming/beats: 0-3s reveal queue, 3-6s sustained flow, 6-8s hold\nAudio: natural city ambience with subtle positive lift\nGlobal invariants: same clinic space, same Dentist A identity, same motion language\nConstraints: under-18 safe, no logos/trademarks, no captions\nAvoid: crowd chaos, clone-looking faces, overlapping silhouette clutter, extra jitter",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

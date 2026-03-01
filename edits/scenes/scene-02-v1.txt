@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 02 exit beat
+Primary request: Dentist A leaves office with discouraged posture after seeing bad data
+Scene/background: continuous same office to doorway path
+Subject: Dentist A in clinic attire moving from desk toward exit
+Action: he shuts laptop partially, stands, walks to door with slumped shoulders
+Camera: medium follow shot from behind-left, steady slow track
+Lighting/mood: dim practical interior lighting, somber tone
+Color palette: charcoal, cool neutral, muted red remnants
+Style/format: stylized CG cinematic realism
+Timing/beats: 0-1s stand, 1-3s walk, 3-4s door exit beat
+Audio: soft room tone and distant city ambience
+Constraints: no text overlays, maintain identity continuity with anchor Dentist A
+Avoid: foot sliding, body warping, erratic tracking

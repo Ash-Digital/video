@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772302483,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a3309304f48193b2f071532939e0320c76f30d7edd2da5",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: continuity anchor frame for 30-second Root Data trailer\nPrimary request: stylized CG male dentist protagonist in his mid-30s standing in a modern dental office, consistent identity anchor\nScene/background: premium dental office interior, desk with monitor, soft practical lights, clean equipment in background\nSubject: Dentist A, short dark hair, clean-shaven, navy scrub top under light gray lab coat, calm neutral expression\nAction: subtle breathing idle only, almost still for identity lock\nCamera: chest-up portrait framing, eye level, 50mm lens look, locked camera\nLighting/mood: neutral cinematic key with soft fill, realistic skin shading, no harsh shadows\nColor palette: charcoal, cool neutral gray, soft teal accents\nStyle/format: stylized CG realism, polished cinematic render, no cartoon exaggeration\nTiming/beats: hold steady composition for full 4 seconds\nAudio: none\nConstraints: under-18 safe, fictional character, no logos, no on-screen text\nAvoid: face morphing, flicker, warping, exaggerated facial features",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772302560,
+    "created_at": 1772302483,
+    "error": null,
+    "expires_at": 1772306160,
+    "id": "video_69a3309304f48193b2f071532939e0320c76f30d7edd2da5",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: continuity anchor frame for 30-second Root Data trailer\nPrimary request: stylized CG male dentist protagonist in his mid-30s standing in a modern dental office, consistent identity anchor\nScene/background: premium dental office interior, desk with monitor, soft practical lights, clean equipment in background\nSubject: Dentist A, short dark hair, clean-shaven, navy scrub top under light gray lab coat, calm neutral expression\nAction: subtle breathing idle only, almost still for identity lock\nCamera: chest-up portrait framing, eye level, 50mm lens look, locked camera\nLighting/mood: neutral cinematic key with soft fill, realistic skin shading, no harsh shadows\nColor palette: charcoal, cool neutral gray, soft teal accents\nStyle/format: stylized CG realism, polished cinematic render, no cartoon exaggeration\nTiming/beats: hold steady composition for full 4 seconds\nAudio: none\nConstraints: under-18 safe, fictional character, no logos, no on-screen text\nAvoid: face morphing, flicker, warping, exaggerated facial features",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

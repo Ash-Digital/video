@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 05 cinematic clarity shift
+Primary request: cinematic dashboard transition from dense, cluttered view to clean, organized view
+Scene/background: same office desk and monitor continuity with Dentist A profile
+Subject: dashboard readability improvement and Dentist A expression settling into calm confidence
+Action: complex dashboard elements simplify into clear organized pathways, then hold stable
+Camera: stable close-medium framing with subtle push and composed lock
+Lighting/mood: smooth transition from moody low-key to balanced confident light
+Color palette: neutral-charcoal base with controlled teal/green finish accents
+Style/format: stylized CG cinematic realism consistent with v5 scenes
+Timing/beats: 0-1.5s dense state, 1.5-3.2s simplification, 3.2-4s stable hold
+Audio: soft uplifting ambience
+Global invariants: same Dentist A identity, same office geometry, same dashboard visual language
+Constraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text
+Avoid: flicker, unreadable UI, abrupt jumps, overglow

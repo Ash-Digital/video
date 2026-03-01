@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 06 readability refinement
+Primary request: same shot, improve queue legibility and spacing only
+Scene/background: unchanged clinic exterior
+Subject: same Dentist A and patient line
+Action: same flow pattern
+Camera: unchanged wide lateral glide
+Lighting/mood: unchanged
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: unchanged
+Audio: unchanged
+Constraints: keep all blocking and movement intent identical; clarify spacing only
+Avoid: overlapping silhouettes, background clutter noise

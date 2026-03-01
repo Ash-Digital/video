@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772380266,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a4606a6bac8190a054a9942bcd668604c2cf545865b1a2",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 03 transition continuity (v4 final pass)\nPrimary request: introduce Dentist B and the supercar as a clear but grounded contrast moment\nScene/background: same clinic exterior world continuity, early evening ambience\nSubject: Dentist B and metallic graphite luxury supercar with consistent silhouette and material response\nAction: controlled car arrival, Dentist B exits calmly, acknowledges Dentist A with one confident gesture\nCamera: single wide-to-medium reveal move, smooth braking settle, clean composition lock\nLighting/mood: warmer than problem phase but still balanced and realistic\nColor palette: charcoal base, restrained amber highlights, subtle teal accents\nStyle/format: stylized CG cinematic realism matching scenes 01-02 v4 treatment\nTiming/beats: 0-2s arrival, 2-3.2s exit and acknowledgment, 3.2-4s hold\nAudio: restrained premium engine tone with soft city ambience\nGlobal invariants: same Dentist B identity, same supercar shape, same clinic environment continuity\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: badge-like emblems, wheel distortion, abrupt motion blur spikes",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772380403,
+    "created_at": 1772380266,
+    "error": null,
+    "expires_at": 1772384003,
+    "id": "video_69a4606a6bac8190a054a9942bcd668604c2cf545865b1a2",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 03 transition continuity (v4 final pass)\nPrimary request: introduce Dentist B and the supercar as a clear but grounded contrast moment\nScene/background: same clinic exterior world continuity, early evening ambience\nSubject: Dentist B and metallic graphite luxury supercar with consistent silhouette and material response\nAction: controlled car arrival, Dentist B exits calmly, acknowledges Dentist A with one confident gesture\nCamera: single wide-to-medium reveal move, smooth braking settle, clean composition lock\nLighting/mood: warmer than problem phase but still balanced and realistic\nColor palette: charcoal base, restrained amber highlights, subtle teal accents\nStyle/format: stylized CG cinematic realism matching scenes 01-02 v4 treatment\nTiming/beats: 0-2s arrival, 2-3.2s exit and acknowledgment, 3.2-4s hold\nAudio: restrained premium engine tone with soft city ambience\nGlobal invariants: same Dentist B identity, same supercar shape, same clinic environment continuity\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: badge-like emblems, wheel distortion, abrupt motion blur spikes",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

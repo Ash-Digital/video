@@ -1,0 +1,13 @@
+Use case: style-lock anchor for 30-second dental anime trailer
+Primary request: anime-only clinic office environment anchor for all interior shots
+Scene/background: modern dental office interior at night, desk and monitor visible, organized equipment, no people
+Subject: office layout and monitor area only
+Action: static hold with subtle monitor glow only
+Camera: medium-wide locked frame, slight angle toward desk and monitor
+Lighting/mood: low-key cinematic anime lighting with clean cel-shaded shadow shapes
+Color palette: charcoal, muted steel blue, deep red accent highlights
+Style/format: high-end 2D anime feature film, hand-drawn linework, cel shading, consistent line weight, painterly 2D backgrounds
+Timing/beats: hold steady for 4 seconds
+Audio: none
+Constraints: anime style lock reference, no text overlays, no logos
+Avoid: photoreal rendering, live-action lighting, CGI plastic materials, noisy grain, style switching

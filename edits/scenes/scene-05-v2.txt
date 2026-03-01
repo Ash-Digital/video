@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 05 readability refinement
+Primary request: same shot, increase contrast between red before-state and green after-state only
+Scene/background: unchanged
+Subject: same monitor and Dentist A profile
+Action: same transformation arc
+Camera: unchanged
+Lighting/mood: unchanged overall, stronger state separation
+Color palette: unchanged anchors, clearer threshold between states
+Style/format: unchanged
+Timing/beats: unchanged
+Audio: unchanged
+Constraints: keep composition and timing fixed; improve state readability only
+Avoid: clipping in reds/greens, cross-color contamination

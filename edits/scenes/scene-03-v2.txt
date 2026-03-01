@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 03 readability refinement
+Primary request: same shot, improve clarity of Dentist B face and car silhouette only
+Scene/background: unchanged curbside setup
+Subject: same Dentist B and same supercar
+Action: same arrival and exit motion
+Camera: unchanged reveal move
+Lighting/mood: slightly stronger warm rim light for subject separation
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: unchanged
+Audio: unchanged
+Constraints: keep move and blocking identical; improve readability only
+Avoid: overexposed chrome highlights, facial detail loss

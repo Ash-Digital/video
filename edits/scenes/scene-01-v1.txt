@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 01 problem setup
+Primary request: close-up of a dental analytics dashboard dominated by red warning states while Dentist A appears frustrated
+Scene/background: same anchor office environment at night, monitor on desk, tense atmosphere
+Subject: monitor with red charts and alerts, Dentist A reflected and partially visible beside screen
+Action: Dentist A leans in, exhales in frustration, slight head drop
+Camera: tight close-up on monitor with shallow depth, subtle uneasy micro push-in
+Lighting/mood: low-key, cool shadows with red dashboard glow on face
+Color palette: deep charcoal, warning red, muted steel gray
+Style/format: stylized CG cinematic realism, high detail screen elements
+Timing/beats: 0-2s inspect red dashboard, 2-4s frustration beat
+Audio: subtle low tension hum
+Constraints: no logos, no on-screen text captions, clear visual red-problem signal
+Avoid: unreadable UI clutter, screen flicker artifacts, chaotic camera motion

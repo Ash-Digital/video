@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 04 timing polish
+Primary request: same shot, improve gesture-to-reaction timing only
+Scene/background: unchanged
+Subject: unchanged
+Action: Dentist B gesture lands earlier, Dentist A reaction holds cleaner
+Camera: unchanged dolly-in path
+Lighting/mood: unchanged
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: preserve story beats, polish timing rhythm only
+Audio: unchanged
+Constraints: same composition and motion path; timing polish only
+Avoid: reaction snap cuts, micro jitter

@@ -1,0 +1,13 @@
+Use case: 30-second dental trailer, anime consistency pass
+Primary request: dentist looks out and sees patients lining up outside his office
+Scene/background: view from clinic doorway/window toward exterior queue
+Subject: same dentist in foreground silhouette, adult patient queue outside
+Action: queue reveal then subtle confident reaction
+Camera: over-shoulder reveal and short hold, smooth stable movement
+Lighting/mood: bright optimistic daytime with controlled cel-shaded contrast
+Color palette: clean neutrals, soft green accents, warm daylight
+Style/format: high-end 2D anime feature film, hand-drawn linework, cel shading, consistent line weight, painterly 2D backgrounds
+Timing/beats: 0-2s queue reveal, 2-4s reaction hold
+Audio: natural street ambience with soft uplifting underscore
+Constraints: orderly realistic queue, no logos, no text overlays
+Avoid: photoreal faces, duplicated crowd faces, chaotic motion, style switching

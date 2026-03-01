@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772302939,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a3325b7be8819182cc1614eef563c908471ec390250c56",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: continuity anchor frame for 30-second Root Data trailer\nPrimary request: generic luxury supercar identity anchor for recurring success motif\nScene/background: outside dental clinic curbside, clean modern street, early evening glow\nSubject: sleek low-profile metallic graphite luxury supercar, no visible brand badges\nAction: parked, minimal idle reflections only\nCamera: three-quarter front view hero framing, low angle, locked camera\nLighting/mood: warm aspirational rim light with soft cool fill\nColor palette: graphite metallic, warm amber highlights, cool neutral shadows\nStyle/format: stylized CG realism, premium automotive commercial look\nTiming/beats: static hero hold for 4 seconds\nAudio: none\nConstraints: no recognizable logos or trademarks, no text overlays\nAvoid: badge-like emblems, distorted wheel geometry, reflection flicker",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772303004,
+    "created_at": 1772302939,
+    "error": null,
+    "expires_at": 1772306604,
+    "id": "video_69a3325b7be8819182cc1614eef563c908471ec390250c56",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: continuity anchor frame for 30-second Root Data trailer\nPrimary request: generic luxury supercar identity anchor for recurring success motif\nScene/background: outside dental clinic curbside, clean modern street, early evening glow\nSubject: sleek low-profile metallic graphite luxury supercar, no visible brand badges\nAction: parked, minimal idle reflections only\nCamera: three-quarter front view hero framing, low angle, locked camera\nLighting/mood: warm aspirational rim light with soft cool fill\nColor palette: graphite metallic, warm amber highlights, cool neutral shadows\nStyle/format: stylized CG realism, premium automotive commercial look\nTiming/beats: static hero hold for 4 seconds\nAudio: none\nConstraints: no recognizable logos or trademarks, no text overlays\nAvoid: badge-like emblems, distorted wheel geometry, reflection flicker",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

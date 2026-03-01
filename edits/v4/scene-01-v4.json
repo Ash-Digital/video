@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772379182,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a45c2ecf9c8190895eceaa4522a2830d8ee4f9afd782c6",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 tone anchor (v4 cohesion pass)\nPrimary request: establish the unified problem-phase tone with Dentist A facing a red-heavy dashboard state\nScene/background: same continuity office environment at night, clean desk monitor as primary focus\nSubject: readable red-status dashboard and Dentist A visible in reflection/profile with restrained frustration\nAction: Dentist A studies dashboard, exhales once, slight head drop, then brief still hold\nCamera: single controlled micro push-in, stable and smooth, no secondary movement\nLighting/mood: low-key cinematic tension with motivated monitor glow on face\nColor palette: deep charcoal, controlled warning red, muted steel gray\nStyle/format: stylized CG cinematic realism with consistent texture and contrast response\nTiming/beats: 0-2s dashboard read, 2-3.2s frustration beat, 3.2-4s steady hold\nAudio: subtle low tension ambience only\nGlobal invariants: same Dentist A identity, same office layout, same dashboard design language as all other scenes\nConstraints: under-18 safe, fictional people only, no logos/trademarks, no on-screen text\nAvoid: UI illegibility, flicker, highlight clipping, camera jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772379258,
+    "created_at": 1772379182,
+    "error": null,
+    "expires_at": 1772382858,
+    "id": "video_69a45c2ecf9c8190895eceaa4522a2830d8ee4f9afd782c6",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 tone anchor (v4 cohesion pass)\nPrimary request: establish the unified problem-phase tone with Dentist A facing a red-heavy dashboard state\nScene/background: same continuity office environment at night, clean desk monitor as primary focus\nSubject: readable red-status dashboard and Dentist A visible in reflection/profile with restrained frustration\nAction: Dentist A studies dashboard, exhales once, slight head drop, then brief still hold\nCamera: single controlled micro push-in, stable and smooth, no secondary movement\nLighting/mood: low-key cinematic tension with motivated monitor glow on face\nColor palette: deep charcoal, controlled warning red, muted steel gray\nStyle/format: stylized CG cinematic realism with consistent texture and contrast response\nTiming/beats: 0-2s dashboard read, 2-3.2s frustration beat, 3.2-4s steady hold\nAudio: subtle low tension ambience only\nGlobal invariants: same Dentist A identity, same office layout, same dashboard design language as all other scenes\nConstraints: under-18 safe, fictional people only, no logos/trademarks, no on-screen text\nAvoid: UI illegibility, flicker, highlight clipping, camera jitter",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

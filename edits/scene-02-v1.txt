@@ -1,0 +1,14 @@
+Use case: 30-second brand trailer, scene 2 (4-12s) "What is Root Data"
+Primary request: cinematic abstract visualization that explains Root Data as a system that connects fragmented data into one clear source of truth
+Scene/background: dark premium tech space with layered translucent data panels floating in depth
+Subject: luminous data nodes and connection paths converging into a central clean core
+Action: fragmented nodes drift in from left and right, then lock into an organized network map centered in frame over 8 seconds
+Camera: slow forward dolly with slight parallax, stabilized motion
+Lighting/mood: controlled low-key with cyan and soft white highlights, confident and precise
+Color palette: #0E1116, #EAF0F6, #22C7D6, #6BE3C3
+Style/format: polished motion-graphics realism, brand film, 16:9
+Timing/beats: 0-2s fragmentation, 2-5s convergence, 5-7s network lock, 7-8s readable hold
+Audio: subtle synthetic pulse and tonal rise, no voice
+Text (verbatim): "What is Root Data?"
+Constraints: under-18 safe, no copyrighted characters/music, no people, no logos, keep text short and legible
+Avoid: text jitter, flicker, cluttered overlays, chaotic camera movement

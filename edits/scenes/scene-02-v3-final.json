@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772304412,
+  "created_at": 1772304212,
+  "error": null,
+  "expires_at": 1772308012,
+  "id": "video_69a3375490cc81908562106fd5f0c14f071889a46e0ebed9",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second Root Data trailer, scene 02 timing polish\nPrimary request: same shot, polish walking cadence and camera stabilization only\nScene/background: unchanged\nSubject: unchanged\nAction: unchanged exit movement with smoother foot timing\nCamera: same follow path with reduced sway\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve story timing, smoother motion rhythm only\nAudio: unchanged\nConstraints: no composition changes, timing polish only\nAvoid: gait jitter, camera wobble spikes",
+  "remixed_from_video_id": "video_69a336f10e5c81908a4bb9e4f26b9dd40c80f34294674017",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "completed"
+}

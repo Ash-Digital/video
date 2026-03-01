@@ -1,0 +1,15 @@
+{
+  "completed_at": null,
+  "created_at": 1772305723,
+  "error": null,
+  "expires_at": null,
+  "id": "video_69a33d3b63b081909e1c4ba8e650b58f0d5624e8525c4b65",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 0,
+  "prompt": "Use case: 30-second Root Data trailer, scene 04 timing polish\nPrimary request: same shot, improve gesture-to-reaction timing only\nScene/background: unchanged\nSubject: unchanged\nAction: Dentist B gesture lands earlier, Dentist A reaction holds cleaner\nCamera: unchanged dolly-in path\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve story beats, polish timing rhythm only\nAudio: unchanged\nConstraints: same composition and motion path; timing polish only\nAvoid: reaction snap cuts, micro jitter",
+  "remixed_from_video_id": "video_69a33c7c18c08193a2fd581e2de12eff0dc6d9ae188c34a3",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "queued"
+}

@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 02 cinematic continuation
+Primary request: Dentist A exits office with quiet disappointment, preserving scene 01 mood
+Scene/background: same office path and doorway continuity
+Subject: Dentist A body language progression from stress toward decision
+Action: closes workstation, stands, measured walk to doorway, exits frame
+Camera: controlled medium follow from rear three-quarter angle, smooth cadence
+Lighting/mood: low-key interior with subtle doorway separation, emotionally restrained
+Color palette: charcoal, cool neutrals, muted red residue
+Style/format: stylized CG cinematic realism with consistent tonal response
+Timing/beats: 0-1s decision beat, 1-3.2s walk, 3.2-4s exit hold
+Audio: room tone and distant exterior ambience
+Global invariants: same Dentist A, same office geometry, same motion grammar
+Constraints: under-18 safe, no logos/trademarks, no captions
+Avoid: gait jitter, foot sliding, clipped highlights

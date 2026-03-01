@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772383268,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a46c2460308190a8daf9cde5e4303203bae1f8ca89af1f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, contrast and solution introduction\nPrimary request: dentist leaves office, friend picks him up in a luxury supercar with lamborghini-style profile, they arrive at friend's busy clinic, friend shows clean green Root Data dashboard\nScene/background: exterior curb pickup, then active clinic lobby/hallway, then consultation room\nSubject: same dentist plus successful friend dentist, both fictional adults\nAction: beat 1 struggling dentist exits office, beat 2 friend arrives in luxury supercar and waves him in, beat 3 cut to friend's clinic visibly busy with patient flow, beat 4 friend points at a clean green dashboard in a room\nCamera: cinematic sequence with smooth match cuts, no aggressive movement\nLighting/mood: from cool stress tone to brighter confident tone\nColor palette: start muted neutrals, transition to cleaner warm neutrals and green accents\nStyle/format: photoreal live-action cinematic realism\nTiming/beats: 0-3s exit and pickup, 3-7s busy clinic proof, 7-12s green dashboard reveal\nAudio: subtle city exterior, lobby ambience, calm uplift underscore\nConstraints: luxury supercar look only, no visible brand logos or badges, no text overlays\nAvoid: exaggerated acting, chaotic extras, flashy speed ramps",
+    "remixed_from_video_id": null,
+    "seconds": "12",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772383717,
+    "created_at": 1772383268,
+    "error": null,
+    "expires_at": 1772387317,
+    "id": "video_69a46c2460308190a8daf9cde5e4303203bae1f8ca89af1f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, contrast and solution introduction\nPrimary request: dentist leaves office, friend picks him up in a luxury supercar with lamborghini-style profile, they arrive at friend's busy clinic, friend shows clean green Root Data dashboard\nScene/background: exterior curb pickup, then active clinic lobby/hallway, then consultation room\nSubject: same dentist plus successful friend dentist, both fictional adults\nAction: beat 1 struggling dentist exits office, beat 2 friend arrives in luxury supercar and waves him in, beat 3 cut to friend's clinic visibly busy with patient flow, beat 4 friend points at a clean green dashboard in a room\nCamera: cinematic sequence with smooth match cuts, no aggressive movement\nLighting/mood: from cool stress tone to brighter confident tone\nColor palette: start muted neutrals, transition to cleaner warm neutrals and green accents\nStyle/format: photoreal live-action cinematic realism\nTiming/beats: 0-3s exit and pickup, 3-7s busy clinic proof, 7-12s green dashboard reveal\nAudio: subtle city exterior, lobby ambience, calm uplift underscore\nConstraints: luxury supercar look only, no visible brand logos or badges, no text overlays\nAvoid: exaggerated acting, chaotic extras, flashy speed ramps",
+    "remixed_from_video_id": null,
+    "seconds": "12",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

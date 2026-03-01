@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 02 timing polish
+Primary request: same shot, polish walking cadence and camera stabilization only
+Scene/background: unchanged
+Subject: unchanged
+Action: unchanged exit movement with smoother foot timing
+Camera: same follow path with reduced sway
+Lighting/mood: unchanged
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: preserve story timing, smoother motion rhythm only
+Audio: unchanged
+Constraints: no composition changes, timing polish only
+Avoid: gait jitter, camera wobble spikes

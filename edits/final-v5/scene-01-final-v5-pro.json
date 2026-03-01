@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772381367,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a464b780308190a0b5bdc71c50093d057cd40214ae3415",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 cinematic setup\nPrimary request: cinematic close-up of Dentist A confronting a red-heavy performance dashboard, emotionally restrained frustration\nScene/background: same office continuity at night, monitor as key practical source\nSubject: readable red dashboard and Dentist A reflection/profile in the same frame\nAction: focused read, single exhale, subtle head drop, final stillness\nCamera: slow deliberate micro dolly-in, stable lock at end\nLighting/mood: moody low-key tension, controlled red spill, realistic skin shading\nColor palette: charcoal black, disciplined warning red, cool gray\nStyle/format: stylized CG with filmic contrast and subtle texture\nTiming/beats: 0-2s read, 2-3.2s emotion beat, 3.2-4s hold\nAudio: low ambient tension only\nGlobal invariants: same Dentist A identity, same office geometry, same dashboard design language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: UI blur, bloom halos, camera jitter, flicker",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772381498,
+    "created_at": 1772381367,
+    "error": null,
+    "expires_at": 1772385098,
+    "id": "video_69a464b780308190a0b5bdc71c50093d057cd40214ae3415",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 cinematic setup\nPrimary request: cinematic close-up of Dentist A confronting a red-heavy performance dashboard, emotionally restrained frustration\nScene/background: same office continuity at night, monitor as key practical source\nSubject: readable red dashboard and Dentist A reflection/profile in the same frame\nAction: focused read, single exhale, subtle head drop, final stillness\nCamera: slow deliberate micro dolly-in, stable lock at end\nLighting/mood: moody low-key tension, controlled red spill, realistic skin shading\nColor palette: charcoal black, disciplined warning red, cool gray\nStyle/format: stylized CG with filmic contrast and subtle texture\nTiming/beats: 0-2s read, 2-3.2s emotion beat, 3.2-4s hold\nAudio: low ambient tension only\nGlobal invariants: same Dentist A identity, same office geometry, same dashboard design language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: UI blur, bloom halos, camera jitter, flicker",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

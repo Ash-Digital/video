@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 04 readability refinement
+Primary request: same shot, improve screen legibility and hand gesture clarity only
+Scene/background: unchanged
+Subject: same two-character composition and same screen
+Action: same gesture and reaction
+Camera: unchanged medium two-shot
+Lighting/mood: slightly reduced glare on display
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: unchanged
+Audio: unchanged
+Constraints: keep blocking identical; modify clarity only
+Avoid: display bloom, finger warping

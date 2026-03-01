@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 07 readability refinement
+Primary request: same shot, improve Dentist A visibility in vehicle and car body contour clarity only
+Scene/background: unchanged golden-hour exterior
+Subject: same Dentist A and same supercar
+Action: same pull-away movement
+Camera: unchanged hero-to-trail perspective
+Lighting/mood: slightly improved cabin and rim illumination
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: unchanged
+Audio: unchanged
+Constraints: keep composition and movement identical; clarity adjustment only
+Avoid: reflective clipping, silhouette loss through glass

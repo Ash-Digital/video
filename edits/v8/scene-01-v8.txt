@@ -1,0 +1,13 @@
+Use case: 30-second dental business trailer, corrected scene 1
+Primary request: dentist in a dark office frustrated while looking at a fully red dashboard
+Scene/background: very dim dental office at night, monitor is dominant light source
+Subject: dashboard and dentist from behind/over-shoulder; no direct face-to-camera portrait
+Action: dentist leans toward monitor, studies red metrics, frustrated exhale, slight shoulder drop
+Camera: over-shoulder close shot locked on screen and side profile only
+Lighting/mood: dark moody realism, red monitor spill on hands and cheek, tense atmosphere
+Color palette: near-black office, deep red dashboard, cool gray shadows
+Style/format: photoreal live-action realism
+Timing/beats: 0-2.5s dashboard read, 2.5-4s frustration beat and hold
+Audio: low room tone
+Constraints: no logos, no on-screen text overlays, fictional adult only
+Avoid: direct camera stare, center-framed face, bright office lighting, CGI look, shaky motion, unreadable UI

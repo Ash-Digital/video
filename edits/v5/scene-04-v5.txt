@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 04 cinematic inflection
+Primary request: Dentist B introduces Root Data to Dentist A as a calm, clear turning point
+Scene/background: same office continuity with slightly cleaner balance than problem phase
+Subject: both dentists and readable green/teal structured dashboard
+Action: one clear guiding gesture from Dentist B, focused recognition from Dentist A
+Camera: medium two-shot with subtle forward drift and composed lock
+Lighting/mood: hopeful but grounded, balanced key/fill, reduced contrast from scenes 01-02
+Color palette: charcoal base, disciplined teal/green accents, natural skin tones
+Style/format: stylized CG cinematic realism with cohesive filmic response
+Timing/beats: 0-1.8s reveal, 1.8-3.2s gesture/reaction, 3.2-4s hold
+Audio: restrained tonal lift
+Global invariants: same Dentist A/B identities, same office geometry, same dashboard language
+Constraints: under-18 safe, no logos/trademarks, no captions
+Avoid: screen glare bloom, finger deformation, abrupt camera acceleration

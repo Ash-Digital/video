@@ -1,0 +1,14 @@
+Use case: 30-second brand trailer, opening hook shot
+Primary request: same shot and framing, improve readability and polish only
+Scene/background: unchanged dark neutral studio void with subtle ground texture
+Subject: unchanged stylized root-and-data structure
+Action: same motion arc, but final lock occurs 0.5 seconds earlier and holds stable longer
+Camera: unchanged locked medium-wide with subtle 5 percent push-in
+Lighting/mood: slightly brighter cyan edge light on final frame for cleaner separation
+Color palette: unchanged #0E1116, #EAF0F6, #22C7D6, #6BE3C3
+Style/format: unchanged polished motion-graphics realism
+Timing/beats: roots emerge, branch, lock network by beat 3.5, hold to beat 4
+Audio: unchanged soft synthetic pulse
+Text (verbatim): "Root Data"
+Constraints: keep subject, framing, and overall composition unchanged
+Avoid: text flicker, letter warping, busy particle noise near text

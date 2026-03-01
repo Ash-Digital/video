@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772305069,
+  "created_at": 1772305001,
+  "error": null,
+  "expires_at": 1772308669,
+  "id": "video_69a33a69c9088190bf6bfb77d04b6f4905bfe1181fcba323",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second Root Data trailer, scene 03 readability refinement\nPrimary request: same shot, improve clarity of Dentist B face and car silhouette only\nScene/background: unchanged curbside setup\nSubject: same Dentist B and same supercar\nAction: same arrival and exit motion\nCamera: unchanged reveal move\nLighting/mood: slightly stronger warm rim light for subject separation\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: unchanged\nAudio: unchanged\nConstraints: keep move and blocking identical; improve readability only\nAvoid: overexposed chrome highlights, facial detail loss",
+  "remixed_from_video_id": "video_69a33a1b9430819195e90c3edfb1ad6c0744d4d1dea61535",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "completed"
+}

@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772308038,
+  "created_at": 1772307810,
+  "error": null,
+  "expires_at": 1772311638,
+  "id": "video_69a34562658481939a41d00c2a18fb0c0d8c93377260295c",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second Root Data trailer, scene 07 readability refinement\nPrimary request: same shot, improve Dentist A visibility in vehicle and car body contour clarity only\nScene/background: unchanged golden-hour exterior\nSubject: same Dentist A and same supercar\nAction: same pull-away movement\nCamera: unchanged hero-to-trail perspective\nLighting/mood: slightly improved cabin and rim illumination\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: unchanged\nAudio: unchanged\nConstraints: keep composition and movement identical; clarity adjustment only\nAvoid: reflective clipping, silhouette loss through glass",
+  "remixed_from_video_id": "video_69a3450758348191b844b05eb25c6d7504e567a60b53eadf",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "completed"
+}

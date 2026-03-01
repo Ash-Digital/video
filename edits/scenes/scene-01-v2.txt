@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 01 refinement
+Primary request: same shot and composition, improve visual clarity only
+Scene/background: unchanged office and lighting
+Subject: same monitor and same stylized fictional dentist character
+Action: same motion, hold final expression briefly for readability
+Camera: unchanged close-up with subtle push-in
+Lighting/mood: slight contrast improvement for readability
+Color palette: unchanged
+Style/format: unchanged stylized CG cinematic realism
+Timing/beats: unchanged
+Audio: unchanged
+Constraints: family-friendly, under-18 safe, no violence, no logos, no text overlays
+Avoid: flicker, unreadable UI, highlight clipping

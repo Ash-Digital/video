@@ -1,0 +1,13 @@
+Use case: 30-second dental trailer, anime consistency pass
+Primary request: dentist exits office, friend arrives in generic luxury supercar, then friend shows green Root Data dashboard with busy clinic context
+Scene/background: curbside pickup outside clinic then consultation room with active clinic visible through glass corridor
+Subject: same two adult dentists, stable character silhouettes and wardrobe continuity
+Action: 0-4s pickup beat, 4-8s walk through visibly busy clinic corridor, 8-12s friend points at green dashboard in consultation room
+Camera: smooth cinematic movement with clean match cuts, stable framing, no flashy effects
+Lighting/mood: cool stressed start resolving to confident clarity by dashboard reveal
+Color palette: muted neutrals shifting to emerald and teal accents
+Style/format: high-end 2D anime feature film, hand-drawn linework, cel shading, consistent line weight, painterly 2D backgrounds
+Timing/beats: three clear 4-second beats
+Audio: subtle city ambience transitioning to calm clinic interior ambience
+Constraints: same character identity, no logos or badges, no text overlays, clear green dashboard state
+Avoid: photoreal textures, live-action lens look, CGI plastic shading, chaotic crowd behavior, style switching

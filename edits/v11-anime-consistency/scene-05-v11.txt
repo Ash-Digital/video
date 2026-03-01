@@ -1,0 +1,13 @@
+Use case: 30-second dental trailer, anime consistency pass
+Primary request: dentist gets into his own generic luxury supercar next to his friend and they pull away together
+Scene/background: clinic exterior at golden hour
+Subject: same two dentists, two coherent luxury supercar silhouettes
+Action: enter vehicles, synchronized pull-off, brief hero hold
+Camera: low cinematic three-quarter framing with stable horizon
+Lighting/mood: warm confident finish with restrained rim light and clean cel shading
+Color palette: graphite metallic tones, amber highlights, muted teal shadows
+Style/format: high-end 2D anime feature film, hand-drawn linework, cel shading, consistent line weight, painterly 2D backgrounds
+Timing/beats: 0-2s enter, 2-6s pull-off, 6-8s optional hold
+Audio: restrained engine tone and cinematic resolve
+Constraints: no logos or badges, no text overlays, continuity of character and car design
+Avoid: photoreal rendering, live-action lens behavior, plastic CGI surfaces, aggressive motion blur, style switching

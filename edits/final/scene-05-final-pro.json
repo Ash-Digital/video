@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772306400,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a33fe096b88193af498835b54a574c08ae4694142020dc",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 timing polish\nPrimary request: same shot, smooth transformation curve and final hold timing only\nScene/background: unchanged\nSubject: unchanged\nAction: same red-to-green transition with cleaner easing\nCamera: unchanged\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: same beats with smoother mid-transition cadence\nAudio: unchanged\nConstraints: no framing change; timing polish only\nAvoid: abrupt color jumps, end-frame drift",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772306526,
+    "created_at": 1772306400,
+    "error": null,
+    "expires_at": 1772310126,
+    "id": "video_69a33fe096b88193af498835b54a574c08ae4694142020dc",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 timing polish\nPrimary request: same shot, smooth transformation curve and final hold timing only\nScene/background: unchanged\nSubject: unchanged\nAction: same red-to-green transition with cleaner easing\nCamera: unchanged\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: same beats with smoother mid-transition cadence\nAudio: unchanged\nConstraints: no framing change; timing polish only\nAvoid: abrupt color jumps, end-frame drift",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "completed_at": null,
+  "created_at": 1772298453,
+  "error": null,
+  "expires_at": null,
+  "id": "video_69a320d5555481919485f2e05857d54f070a2e057c159e4d",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 0,
+  "prompt": "Use case: 30-second brand trailer, opening hook shot\nPrimary request: same shot and framing, improve readability and polish only\nScene/background: unchanged dark neutral studio void with subtle ground texture\nSubject: unchanged stylized root-and-data structure\nAction: same motion arc, but final lock occurs 0.5 seconds earlier and holds stable longer\nCamera: unchanged locked medium-wide with subtle 5 percent push-in\nLighting/mood: slightly brighter cyan edge light on final frame for cleaner separation\nColor palette: unchanged #0E1116, #EAF0F6, #22C7D6, #6BE3C3\nStyle/format: unchanged polished motion-graphics realism\nTiming/beats: roots emerge, branch, lock network by beat 3.5, hold to beat 4\nAudio: unchanged soft synthetic pulse\nText (verbatim): \"Root Data\"\nConstraints: keep subject, framing, and overall composition unchanged\nAvoid: text flicker, letter warping, busy particle noise near text",
+  "remixed_from_video_id": "video_69a3201a2b948190abb35bae7a97149d09f304b449368523",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "queued"
+}

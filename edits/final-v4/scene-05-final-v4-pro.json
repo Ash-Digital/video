@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772380555,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a4618af4b881919fafb45a6771ea740a806b9f378ba931",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 transformation continuity (v4 final pass)\nPrimary request: deliver the clearest red-to-green transformation as the emotional payoff trigger\nScene/background: same office desk and monitor continuity with Dentist A profile in frame\nSubject: dashboard state transition and Dentist A expression shift from stress to relief/confidence\nAction: red dashboard structure reorganizes into clean green pathways while Dentist A posture relaxes\nCamera: stable close-medium composition with one subtle push-in and end hold\nLighting/mood: measured shift from tense low-key to balanced confident light\nColor palette: start deep charcoal and red, end neutral charcoal with clean teal/green accents\nStyle/format: stylized CG cinematic realism aligned with scenes 01 and 04 v4\nTiming/beats: 0-1.5s red read, 1.5-3.2s transformation, 3.2-4s confident hold\nAudio: subtle uplift and restrained ambient resolve\nGlobal invariants: same Dentist A identity, same office geometry, same dashboard design language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: muddy color crossover, flicker during transition, unreadable UI elements",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772380685,
+    "created_at": 1772380555,
+    "error": null,
+    "expires_at": 1772384285,
+    "id": "video_69a4618af4b881919fafb45a6771ea740a806b9f378ba931",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 05 transformation continuity (v4 final pass)\nPrimary request: deliver the clearest red-to-green transformation as the emotional payoff trigger\nScene/background: same office desk and monitor continuity with Dentist A profile in frame\nSubject: dashboard state transition and Dentist A expression shift from stress to relief/confidence\nAction: red dashboard structure reorganizes into clean green pathways while Dentist A posture relaxes\nCamera: stable close-medium composition with one subtle push-in and end hold\nLighting/mood: measured shift from tense low-key to balanced confident light\nColor palette: start deep charcoal and red, end neutral charcoal with clean teal/green accents\nStyle/format: stylized CG cinematic realism aligned with scenes 01 and 04 v4\nTiming/beats: 0-1.5s red read, 1.5-3.2s transformation, 3.2-4s confident hold\nAudio: subtle uplift and restrained ambient resolve\nGlobal invariants: same Dentist A identity, same office geometry, same dashboard design language\nConstraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text\nAvoid: muddy color crossover, flicker during transition, unreadable UI elements",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

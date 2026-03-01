@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 04 product reveal moment
+Primary request: Dentist B shows Root Data on a tablet/monitor to Dentist A inside office
+Scene/background: same anchor office environment, now slightly brighter and cleaner
+Subject: Dentist A and Dentist B beside desk viewing clean organized dashboard with green/teal structure
+Action: Dentist B gestures to simplified data map, Dentist A watches intently
+Camera: medium two-shot from slight side angle, subtle dolly-in
+Lighting/mood: transition toward hopeful, cleaner key light
+Color palette: charcoal base with controlled green/teal accents
+Style/format: stylized CG cinematic realism, clear screen composition
+Timing/beats: 0-2s reveal screen, 2-4s shared recognition moment
+Audio: light tonal lift, subtle tech ambience
+Constraints: no logos or on-screen captions, no real people
+Avoid: unreadable UI, hand deformation, excessive screen glare

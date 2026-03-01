@@ -1,0 +1,14 @@
+Use case: 30-second brand trailer, opening hook shot
+Primary request: abstract data roots grow from dark soil into clean glowing network lines that form a single luminous tree silhouette
+Scene/background: dark neutral studio void with subtle ground texture, no real-world location
+Subject: stylized root-and-data structure, no people
+Action: roots branch upward and resolve into a stable geometric network over 4 seconds
+Camera: locked medium-wide shot, slight 5 percent push-in only
+Lighting/mood: low-key dramatic lighting with soft cyan edge light, precise and premium
+Color palette: #0E1116, #EAF0F6, #22C7D6, #6BE3C3
+Style/format: polished motion-graphics realism, clean brand film look, 16:9
+Timing/beats: beat 1 roots emerge, beat 2 branching accelerates, beat 3 network locks, beat 4 hold for readability
+Audio: soft synthetic pulse and subtle low-frequency swell, no voice
+Text (verbatim): "Root Data"
+Constraints: audience-under-18 safe, no copyrighted characters, no real people, no logos except text shown
+Avoid: flicker, jitter, aggressive camera shake, muddy blacks, unreadable text

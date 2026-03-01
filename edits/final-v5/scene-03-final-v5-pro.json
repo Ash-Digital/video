@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772381658,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a465dab54c8191ab735a0387ef19da04bdd643c2595150",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 03 cinematic contrast\nPrimary request: Dentist B arrives in a luxury supercar with grounded confidence, not flashy excess\nScene/background: same clinic exterior continuity at blue-hour/early evening\nSubject: Dentist B and graphite supercar with coherent material response\nAction: smooth arrival, calm exit, concise acknowledgment toward Dentist A\nCamera: wide reveal into medium composition with stable brake settle\nLighting/mood: warmer than prior scenes, controlled highlights, cinematic restraint\nColor palette: charcoal base, amber accents, subtle teal reflections\nStyle/format: stylized CG cinematic realism matching scenes 01-02 grade behavior\nTiming/beats: 0-2s arrival, 2-3.2s exit/acknowledge, 3.2-4s hold\nAudio: restrained premium engine tone and soft city bed\nGlobal invariants: same Dentist B identity, same car silhouette, same clinic world continuity\nConstraints: under-18 safe, no logos/trademarks, no on-screen text\nAvoid: badge-like details, wheel warp, aggressive blur spikes",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772381791,
+    "created_at": 1772381658,
+    "error": null,
+    "expires_at": 1772385391,
+    "id": "video_69a465dab54c8191ab735a0387ef19da04bdd643c2595150",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 03 cinematic contrast\nPrimary request: Dentist B arrives in a luxury supercar with grounded confidence, not flashy excess\nScene/background: same clinic exterior continuity at blue-hour/early evening\nSubject: Dentist B and graphite supercar with coherent material response\nAction: smooth arrival, calm exit, concise acknowledgment toward Dentist A\nCamera: wide reveal into medium composition with stable brake settle\nLighting/mood: warmer than prior scenes, controlled highlights, cinematic restraint\nColor palette: charcoal base, amber accents, subtle teal reflections\nStyle/format: stylized CG cinematic realism matching scenes 01-02 grade behavior\nTiming/beats: 0-2s arrival, 2-3.2s exit/acknowledge, 3.2-4s hold\nAudio: restrained premium engine tone and soft city bed\nGlobal invariants: same Dentist B identity, same car silhouette, same clinic world continuity\nConstraints: under-18 safe, no logos/trademarks, no on-screen text\nAvoid: badge-like details, wheel warp, aggressive blur spikes",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

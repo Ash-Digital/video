@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772381799,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a466673a90819187bcb5e5c8e1307700e50923ddd92c8f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 cinematic inflection\nPrimary request: Dentist B introduces Root Data to Dentist A as a calm, clear turning point\nScene/background: same office continuity with slightly cleaner balance than problem phase\nSubject: both dentists and readable green/teal structured dashboard\nAction: one clear guiding gesture from Dentist B, focused recognition from Dentist A\nCamera: medium two-shot with subtle forward drift and composed lock\nLighting/mood: hopeful but grounded, balanced key/fill, reduced contrast from scenes 01-02\nColor palette: charcoal base, disciplined teal/green accents, natural skin tones\nStyle/format: stylized CG cinematic realism with cohesive filmic response\nTiming/beats: 0-1.8s reveal, 1.8-3.2s gesture/reaction, 3.2-4s hold\nAudio: restrained tonal lift\nGlobal invariants: same Dentist A/B identities, same office geometry, same dashboard language\nConstraints: under-18 safe, no logos/trademarks, no captions\nAvoid: screen glare bloom, finger deformation, abrupt camera acceleration",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772381934,
+    "created_at": 1772381799,
+    "error": null,
+    "expires_at": 1772385534,
+    "id": "video_69a466673a90819187bcb5e5c8e1307700e50923ddd92c8f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 04 cinematic inflection\nPrimary request: Dentist B introduces Root Data to Dentist A as a calm, clear turning point\nScene/background: same office continuity with slightly cleaner balance than problem phase\nSubject: both dentists and readable green/teal structured dashboard\nAction: one clear guiding gesture from Dentist B, focused recognition from Dentist A\nCamera: medium two-shot with subtle forward drift and composed lock\nLighting/mood: hopeful but grounded, balanced key/fill, reduced contrast from scenes 01-02\nColor palette: charcoal base, disciplined teal/green accents, natural skin tones\nStyle/format: stylized CG cinematic realism with cohesive filmic response\nTiming/beats: 0-1.8s reveal, 1.8-3.2s gesture/reaction, 3.2-4s hold\nAudio: restrained tonal lift\nGlobal invariants: same Dentist A/B identities, same office geometry, same dashboard language\nConstraints: under-18 safe, no logos/trademarks, no captions\nAvoid: screen glare bloom, finger deformation, abrupt camera acceleration",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772298266,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a3201a2b948190abb35bae7a97149d09f304b449368523",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second brand trailer, opening hook shot\nPrimary request: abstract data roots grow from dark soil into clean glowing network lines that form a single luminous tree silhouette\nScene/background: dark neutral studio void with subtle ground texture, no real-world location\nSubject: stylized root-and-data structure, no people\nAction: roots branch upward and resolve into a stable geometric network over 4 seconds\nCamera: locked medium-wide shot, slight 5 percent push-in only\nLighting/mood: low-key dramatic lighting with soft cyan edge light, precise and premium\nColor palette: #0E1116, #EAF0F6, #22C7D6, #6BE3C3\nStyle/format: polished motion-graphics realism, clean brand film look, 16:9\nTiming/beats: beat 1 roots emerge, beat 2 branching accelerates, beat 3 network locks, beat 4 hold for readability\nAudio: soft synthetic pulse and subtle low-frequency swell, no voice\nText (verbatim): \"Root Data\"\nConstraints: audience-under-18 safe, no copyrighted characters, no real people, no logos except text shown\nAvoid: flicker, jitter, aggressive camera shake, muddy blacks, unreadable text",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772298326,
+    "created_at": 1772298266,
+    "error": null,
+    "expires_at": 1772301926,
+    "id": "video_69a3201a2b948190abb35bae7a97149d09f304b449368523",
+    "model": "sora-2",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second brand trailer, opening hook shot\nPrimary request: abstract data roots grow from dark soil into clean glowing network lines that form a single luminous tree silhouette\nScene/background: dark neutral studio void with subtle ground texture, no real-world location\nSubject: stylized root-and-data structure, no people\nAction: roots branch upward and resolve into a stable geometric network over 4 seconds\nCamera: locked medium-wide shot, slight 5 percent push-in only\nLighting/mood: low-key dramatic lighting with soft cyan edge light, precise and premium\nColor palette: #0E1116, #EAF0F6, #22C7D6, #6BE3C3\nStyle/format: polished motion-graphics realism, clean brand film look, 16:9\nTiming/beats: beat 1 roots emerge, beat 2 branching accelerates, beat 3 network locks, beat 4 hold for readability\nAudio: soft synthetic pulse and subtle low-frequency swell, no voice\nText (verbatim): \"Root Data\"\nConstraints: audience-under-18 safe, no copyrighted characters, no real people, no logos except text shown\nAvoid: flicker, jitter, aggressive camera shake, muddy blacks, unreadable text",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

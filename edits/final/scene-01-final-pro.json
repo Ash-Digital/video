@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772303802,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a335ba434c8191a4109256a83cad020b945605a6ef170f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 timing polish\nPrimary request: same shot and composition, smooth micro camera move and settle timing only\nScene/background: unchanged\nSubject: unchanged\nAction: unchanged frustration beat\nCamera: same push-in but with cleaner easing and stable end lock\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve beats, improve motion smoothness only\nAudio: unchanged\nConstraints: keep all visual elements and acting the same; change only camera timing polish\nAvoid: acceleration jitter, end-frame drift",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772303934,
+    "created_at": 1772303802,
+    "error": null,
+    "expires_at": 1772307534,
+    "id": "video_69a335ba434c8191a4109256a83cad020b945605a6ef170f",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second Root Data trailer, scene 01 timing polish\nPrimary request: same shot and composition, smooth micro camera move and settle timing only\nScene/background: unchanged\nSubject: unchanged\nAction: unchanged frustration beat\nCamera: same push-in but with cleaner easing and stable end lock\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: preserve beats, improve motion smoothness only\nAudio: unchanged\nConstraints: keep all visual elements and acting the same; change only camera timing polish\nAvoid: acceleration jitter, end-frame drift",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

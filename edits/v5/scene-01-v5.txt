@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 01 cinematic setup
+Primary request: cinematic close-up of Dentist A confronting a red-heavy performance dashboard, emotionally restrained frustration
+Scene/background: same office continuity at night, monitor as key practical source
+Subject: readable red dashboard and Dentist A reflection/profile in the same frame
+Action: focused read, single exhale, subtle head drop, final stillness
+Camera: slow deliberate micro dolly-in, stable lock at end
+Lighting/mood: moody low-key tension, controlled red spill, realistic skin shading
+Color palette: charcoal black, disciplined warning red, cool gray
+Style/format: stylized CG with filmic contrast and subtle texture
+Timing/beats: 0-2s read, 2-3.2s emotion beat, 3.2-4s hold
+Audio: low ambient tension only
+Global invariants: same Dentist A identity, same office geometry, same dashboard design language
+Constraints: under-18 safe, fictional characters only, no logos/trademarks, no on-screen text
+Avoid: UI blur, bloom halos, camera jitter, flicker

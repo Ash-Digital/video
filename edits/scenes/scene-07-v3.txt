@@ -1,0 +1,13 @@
+Use case: 30-second Root Data trailer, scene 07 timing polish
+Primary request: same shot, smooth vehicle acceleration curve and end hold only
+Scene/background: unchanged
+Subject: unchanged
+Action: same departure with refined acceleration easing
+Camera: unchanged
+Lighting/mood: unchanged
+Color palette: unchanged
+Style/format: unchanged
+Timing/beats: preserve beat timing, polish movement cadence only
+Audio: unchanged
+Constraints: no framing changes; timing polish only
+Avoid: acceleration stutter, camera micro jitter

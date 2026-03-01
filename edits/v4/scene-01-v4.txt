@@ -1,0 +1,14 @@
+Use case: 30-second Root Data trailer, scene 01 tone anchor (v4 cohesion pass)
+Primary request: establish the unified problem-phase tone with Dentist A facing a red-heavy dashboard state
+Scene/background: same continuity office environment at night, clean desk monitor as primary focus
+Subject: readable red-status dashboard and Dentist A visible in reflection/profile with restrained frustration
+Action: Dentist A studies dashboard, exhales once, slight head drop, then brief still hold
+Camera: single controlled micro push-in, stable and smooth, no secondary movement
+Lighting/mood: low-key cinematic tension with motivated monitor glow on face
+Color palette: deep charcoal, controlled warning red, muted steel gray
+Style/format: stylized CG cinematic realism with consistent texture and contrast response
+Timing/beats: 0-2s dashboard read, 2-3.2s frustration beat, 3.2-4s steady hold
+Audio: subtle low tension ambience only
+Global invariants: same Dentist A identity, same office layout, same dashboard design language as all other scenes
+Constraints: under-18 safe, fictional people only, no logos/trademarks, no on-screen text
+Avoid: UI illegibility, flicker, highlight clipping, camera jitter

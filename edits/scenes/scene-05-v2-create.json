@@ -1,0 +1,15 @@
+{
+  "completed_at": null,
+  "created_at": 1772306207,
+  "error": null,
+  "expires_at": null,
+  "id": "video_69a33f1f453881909e7f472b7bf08d9a043db1d607b26471",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 0,
+  "prompt": "Use case: 30-second Root Data trailer, scene 05 readability refinement\nPrimary request: same shot, increase contrast between red before-state and green after-state only\nScene/background: unchanged\nSubject: same monitor and Dentist A profile\nAction: same transformation arc\nCamera: unchanged\nLighting/mood: unchanged overall, stronger state separation\nColor palette: unchanged anchors, clearer threshold between states\nStyle/format: unchanged\nTiming/beats: unchanged\nAudio: unchanged\nConstraints: keep composition and timing fixed; improve state readability only\nAvoid: clipping in reds/greens, cross-color contamination",
+  "remixed_from_video_id": "video_69a33ec43e548190b9384fc056a8e6060c781bd744b8ae03",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "queued"
+}

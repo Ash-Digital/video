@@ -1,0 +1,15 @@
+{
+  "completed_at": null,
+  "created_at": 1772307185,
+  "error": null,
+  "expires_at": null,
+  "id": "video_69a342f1bba8819197fdcbb3417169bd011e613e4704ef27",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 0,
+  "prompt": "Use case: 30-second Root Data trailer, scene 06 readability refinement\nPrimary request: same shot, improve queue legibility and spacing only\nScene/background: unchanged clinic exterior\nSubject: same Dentist A and patient line\nAction: same flow pattern\nCamera: unchanged wide lateral glide\nLighting/mood: unchanged\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: unchanged\nAudio: unchanged\nConstraints: keep all blocking and movement intent identical; clarify spacing only\nAvoid: overlapping silhouettes, background clutter noise",
+  "remixed_from_video_id": "video_69a34259e83c819096e015898099bcd605f7f3766ef05827",
+  "seconds": "8",
+  "size": "1280x720",
+  "status": "queued"
+}

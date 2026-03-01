@@ -1,0 +1,15 @@
+{
+  "completed_at": null,
+  "created_at": 1772304113,
+  "error": null,
+  "expires_at": null,
+  "id": "video_69a336f10e5c81908a4bb9e4f26b9dd40c80f34294674017",
+  "model": "sora-2",
+  "object": "video",
+  "progress": 0,
+  "prompt": "Use case: 30-second Root Data trailer, scene 02 readability refinement\nPrimary request: same shot, improve silhouette clarity of Dentist A against doorway light only\nScene/background: unchanged office-to-door path\nSubject: same Dentist A\nAction: same movement pattern\nCamera: unchanged follow shot\nLighting/mood: slightly brighter doorway edge light for separation\nColor palette: unchanged\nStyle/format: unchanged\nTiming/beats: unchanged\nAudio: unchanged\nConstraints: keep blocking and camera path identical; adjust separation only\nAvoid: blown doorway highlights, shadow flicker",
+  "remixed_from_video_id": "video_69a336a3dc648191b7293b8c0816e1aa053a1e2d9cdaba8c",
+  "seconds": "4",
+  "size": "1280x720",
+  "status": "queued"
+}
