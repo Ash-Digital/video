@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772386300,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a477fc41348193a104b9b1de38669509a329c4362d182c",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot\nPrimary request: over-the-shoulder dentist staring at a dashboard that is a sea of red, clearly frustrated\nScene/background: dark dental office at night, monitor as dominant light source\nSubject: dashboard first, dentist seen from behind and side profile only\nAction: dentist leans in toward screen, scans red metrics, frustrated exhale, slight shoulder drop\nCamera: strict over-the-shoulder close framing, locked on monitor and shoulder line, no direct face-to-camera\nLighting/mood: dark moody realism, red monitor spill on hands and cheek, tense atmosphere\nColor palette: near-black office, deep red dashboard, cool gray shadows\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2.5s dashboard read, 2.5-4s frustration hold\nAudio: low room tone\nConstraints: no logos, no text overlays, fictional adult only\nAvoid: direct camera stare, center portrait framing, bright office lighting, CGI look, shaky motion, unreadable UI",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772386442,
+    "created_at": 1772386300,
+    "error": null,
+    "expires_at": 1772390042,
+    "id": "video_69a477fc41348193a104b9b1de38669509a329c4362d182c",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot\nPrimary request: over-the-shoulder dentist staring at a dashboard that is a sea of red, clearly frustrated\nScene/background: dark dental office at night, monitor as dominant light source\nSubject: dashboard first, dentist seen from behind and side profile only\nAction: dentist leans in toward screen, scans red metrics, frustrated exhale, slight shoulder drop\nCamera: strict over-the-shoulder close framing, locked on monitor and shoulder line, no direct face-to-camera\nLighting/mood: dark moody realism, red monitor spill on hands and cheek, tense atmosphere\nColor palette: near-black office, deep red dashboard, cool gray shadows\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2.5s dashboard read, 2.5-4s frustration hold\nAudio: low room tone\nConstraints: no logos, no text overlays, fictional adult only\nAvoid: direct camera stare, center portrait framing, bright office lighting, CGI look, shaky motion, unreadable UI",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

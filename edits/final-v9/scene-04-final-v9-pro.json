@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772387031,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a47ad74c108190aaee0983004bb4010cf99375ba7a62bc",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, demand proof\nPrimary request: dentist looks out and sees a line of patients outside his office\nScene/background: clinic exterior visible through doorway/window perspective\nSubject: same dentist foreground, adult patient queue outside\nAction: reveal line, dentist reacts with subtle relief and confidence\nCamera: behind-shoulder reveal toward exterior, gentle move and hold\nLighting/mood: bright credible daytime optimism\nColor palette: clean neutrals with subtle green accents\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2s queue reveal, 2-4s reaction hold\nAudio: natural street ambience with soft positive underscore\nConstraints: orderly realistic queue, no logos, no text overlays\nAvoid: duplicated faces, crowd chaos, overacted reaction",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772387168,
+    "created_at": 1772387031,
+    "error": null,
+    "expires_at": 1772390768,
+    "id": "video_69a47ad74c108190aaee0983004bb4010cf99375ba7a62bc",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, demand proof\nPrimary request: dentist looks out and sees a line of patients outside his office\nScene/background: clinic exterior visible through doorway/window perspective\nSubject: same dentist foreground, adult patient queue outside\nAction: reveal line, dentist reacts with subtle relief and confidence\nCamera: behind-shoulder reveal toward exterior, gentle move and hold\nLighting/mood: bright credible daytime optimism\nColor palette: clean neutrals with subtle green accents\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2s queue reveal, 2-4s reaction hold\nAudio: natural street ambience with soft positive underscore\nConstraints: orderly realistic queue, no logos, no text overlays\nAvoid: duplicated faces, crowd chaos, overacted reaction",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

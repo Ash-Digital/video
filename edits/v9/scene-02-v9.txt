@@ -1,0 +1,13 @@
+Use case: 30-second dental business trailer, contrast and opportunity
+Primary request: dentist leaves office, friend arrives in lamborghini-style luxury supercar, then they reach a visibly busier dental clinic, and friend points to a green Root Data dashboard
+Scene/background: office exit curbside, then active clinic lobby, then consultation room
+Subject: same two fictional adult dentists, continuity maintained
+Action: struggling dentist exits, friend pickup, busy clinic reveal, dashboard explanation with clear green state
+Camera: smooth cinematic sequence with clean match cuts, no flashy speed effects
+Lighting/mood: cool stress at start to brighter confident tone by dashboard reveal
+Color palette: muted neutrals to warm neutrals with controlled green accents
+Style/format: photoreal live-action realism
+Timing/beats: 0-3s exit and pickup, 3-7s busy clinic proof, 7-12s green dashboard explanation
+Audio: subtle city and lobby ambience, calm uplift underscore
+Constraints: no visible brand logos or badges, no text overlays
+Avoid: chaotic extras, exaggerated acting, glossy ad-style effects

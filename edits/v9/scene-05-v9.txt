@@ -1,0 +1,13 @@
+Use case: 30-second dental business trailer, closing success image
+Primary request: dentist gets into his own lamborghini-style supercar next to his friend and they pull off
+Scene/background: clinic exterior golden hour
+Subject: same two dentists, two matching luxury supercar silhouettes
+Action: dentist enters, friend in adjacent car, both drive away smoothly
+Camera: low cinematic three-quarter angle, composed final hero framing
+Lighting/mood: warm premium confidence, grounded realism
+Color palette: graphite metallics, amber highlights, natural skin tones
+Style/format: photoreal live-action realism
+Timing/beats: 0-2s enter cars, 2-6s pull-off, 6-8s optional hold
+Audio: restrained engine tone and cinematic resolve
+Constraints: no visible logos or badges, no text overlays
+Avoid: aggressive motion blur, music-video effects, synthetic plastic look

@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772387180,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a47b6bee10819182d85cdcc3c9a63e027fd28f650a2513",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, closing success image\nPrimary request: dentist gets into his own lamborghini-style supercar next to his friend and they pull off\nScene/background: clinic exterior golden hour\nSubject: same two dentists, two matching luxury supercar silhouettes\nAction: dentist enters, friend in adjacent car, both drive away smoothly\nCamera: low cinematic three-quarter angle, composed final hero framing\nLighting/mood: warm premium confidence, grounded realism\nColor palette: graphite metallics, amber highlights, natural skin tones\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2s enter cars, 2-6s pull-off, 6-8s optional hold\nAudio: restrained engine tone and cinematic resolve\nConstraints: no visible logos or badges, no text overlays\nAvoid: aggressive motion blur, music-video effects, synthetic plastic look",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772387442,
+    "created_at": 1772387180,
+    "error": null,
+    "expires_at": 1772391042,
+    "id": "video_69a47b6bee10819182d85cdcc3c9a63e027fd28f650a2513",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, closing success image\nPrimary request: dentist gets into his own lamborghini-style supercar next to his friend and they pull off\nScene/background: clinic exterior golden hour\nSubject: same two dentists, two matching luxury supercar silhouettes\nAction: dentist enters, friend in adjacent car, both drive away smoothly\nCamera: low cinematic three-quarter angle, composed final hero framing\nLighting/mood: warm premium confidence, grounded realism\nColor palette: graphite metallics, amber highlights, natural skin tones\nStyle/format: photoreal live-action realism\nTiming/beats: 0-2s enter cars, 2-6s pull-off, 6-8s optional hold\nAudio: restrained engine tone and cinematic resolve\nConstraints: no visible logos or badges, no text overlays\nAvoid: aggressive motion blur, music-video effects, synthetic plastic look",
+    "remixed_from_video_id": null,
+    "seconds": "8",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

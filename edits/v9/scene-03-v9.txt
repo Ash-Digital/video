@@ -1,0 +1,13 @@
+Use case: 30-second dental business trailer, adoption moment
+Primary request: dentist returns to his office, loads Root Data, dashboard transitions from red to green
+Scene/background: same original office continuity
+Subject: same dentist, focused and determined
+Action: dashboard loads in red, then reorganizes clearly to green
+Camera: medium close on dentist and monitor, controlled subtle push-in
+Lighting/mood: tension releasing into clarity
+Color palette: red-to-green transition with natural neutrals
+Style/format: photoreal live-action realism
+Timing/beats: 0-1.5s red state, 1.5-3s transition, 3-4s green hold
+Audio: subtle UI tone and positive ambience
+Constraints: no text overlays, readable dashboard states
+Avoid: glitch effects, overglow, fake hands or face warping

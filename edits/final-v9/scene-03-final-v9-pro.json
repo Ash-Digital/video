@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772386884,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a47a4429648198b64498d02623b36d0c16f3b114afd570",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, adoption moment\nPrimary request: dentist returns to his office, loads Root Data, dashboard transitions from red to green\nScene/background: same original office continuity\nSubject: same dentist, focused and determined\nAction: dashboard loads in red, then reorganizes clearly to green\nCamera: medium close on dentist and monitor, controlled subtle push-in\nLighting/mood: tension releasing into clarity\nColor palette: red-to-green transition with natural neutrals\nStyle/format: photoreal live-action realism\nTiming/beats: 0-1.5s red state, 1.5-3s transition, 3-4s green hold\nAudio: subtle UI tone and positive ambience\nConstraints: no text overlays, readable dashboard states\nAvoid: glitch effects, overglow, fake hands or face warping",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772387021,
+    "created_at": 1772386884,
+    "error": null,
+    "expires_at": 1772390621,
+    "id": "video_69a47a4429648198b64498d02623b36d0c16f3b114afd570",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, adoption moment\nPrimary request: dentist returns to his office, loads Root Data, dashboard transitions from red to green\nScene/background: same original office continuity\nSubject: same dentist, focused and determined\nAction: dashboard loads in red, then reorganizes clearly to green\nCamera: medium close on dentist and monitor, controlled subtle push-in\nLighting/mood: tension releasing into clarity\nColor palette: red-to-green transition with natural neutrals\nStyle/format: photoreal live-action realism\nTiming/beats: 0-1.5s red state, 1.5-3s transition, 3-4s green hold\nAudio: subtle UI tone and positive ambience\nConstraints: no text overlays, readable dashboard states\nAvoid: glitch effects, overglow, fake hands or face warping",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}
