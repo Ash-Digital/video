@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772395371,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a49b6af2d08191817376be763447000c96902f19f0cde4",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, adoption moment\nPrimary request: dentist returns to his office, loads Root Data, dashboard transitions from red to green\nScene/background: same original office continuity\nSubject: same dentist, focused and determined\nAction: dashboard loads in red, then reorganizes clearly to green as dentist posture relaxes\nCamera: medium close on dentist and monitor, controlled subtle push-in\nLighting/mood: tension releasing into clarity, soft anime bloom on highlights\nColor palette: red-to-green transition with graphite neutrals and clean teal highlights\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, realistic acting beats\nTiming/beats: 0-1.5s red state, 1.5-3s transition, 3-4s green hold\nAudio: subtle UI tone and positive ambience\nConstraints: readable dashboard states, no text overlays, continuity with scene 1 office layout\nAvoid: glitch artifacts, overglow, unreadable UI blocks, extra limbs or finger distortions",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772395504,
+    "created_at": 1772395371,
+    "error": null,
+    "expires_at": 1772399104,
+    "id": "video_69a49b6af2d08191817376be763447000c96902f19f0cde4",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, adoption moment\nPrimary request: dentist returns to his office, loads Root Data, dashboard transitions from red to green\nScene/background: same original office continuity\nSubject: same dentist, focused and determined\nAction: dashboard loads in red, then reorganizes clearly to green as dentist posture relaxes\nCamera: medium close on dentist and monitor, controlled subtle push-in\nLighting/mood: tension releasing into clarity, soft anime bloom on highlights\nColor palette: red-to-green transition with graphite neutrals and clean teal highlights\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, realistic acting beats\nTiming/beats: 0-1.5s red state, 1.5-3s transition, 3-4s green hold\nAudio: subtle UI tone and positive ambience\nConstraints: readable dashboard states, no text overlays, continuity with scene 1 office layout\nAvoid: glitch artifacts, overglow, unreadable UI blocks, extra limbs or finger distortions",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

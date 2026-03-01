@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772395510,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a49bf5f0e881909cb19d3c4e1612960427583125ee61f1",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, demand proof\nPrimary request: dentist looks out and sees a line of patients outside his office\nScene/background: clinic exterior visible through doorway or window perspective\nSubject: same dentist in foreground, adult patient queue outside\nAction: reveal line, dentist reacts with subtle relief and confidence\nCamera: over-shoulder reveal toward exterior, gentle move and hold\nLighting/mood: bright credible daytime optimism, polished anime daylight rendering\nColor palette: clean neutrals with soft green accents and warm sunlight\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, grounded cinematic realism\nTiming/beats: 0-2s queue reveal, 2-4s reaction hold\nAudio: natural street ambience with soft positive underscore\nConstraints: orderly realistic queue, no logos, no text overlays, continuity of clinic architecture\nAvoid: duplicated faces, crowd chaos, overacted reaction, flat TV-cartoon look",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772395644,
+    "created_at": 1772395510,
+    "error": null,
+    "expires_at": 1772399244,
+    "id": "video_69a49bf5f0e881909cb19d3c4e1612960427583125ee61f1",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, demand proof\nPrimary request: dentist looks out and sees a line of patients outside his office\nScene/background: clinic exterior visible through doorway or window perspective\nSubject: same dentist in foreground, adult patient queue outside\nAction: reveal line, dentist reacts with subtle relief and confidence\nCamera: over-shoulder reveal toward exterior, gentle move and hold\nLighting/mood: bright credible daytime optimism, polished anime daylight rendering\nColor palette: clean neutrals with soft green accents and warm sunlight\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, grounded cinematic realism\nTiming/beats: 0-2s queue reveal, 2-4s reaction hold\nAudio: natural street ambience with soft positive underscore\nConstraints: orderly realistic queue, no logos, no text overlays, continuity of clinic architecture\nAvoid: duplicated faces, crowd chaos, overacted reaction, flat TV-cartoon look",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

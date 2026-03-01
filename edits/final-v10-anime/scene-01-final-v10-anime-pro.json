@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772394805,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a4993504a081909c6c1c7a70ac50320b5e34ded70c886c",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot\nPrimary request: over-the-shoulder dentist staring at a dashboard that is a sea of red, clearly frustrated\nScene/background: dark dental office at night, monitor as dominant light source\nSubject: dashboard first, dentist seen from behind and side profile only\nAction: dentist leans in toward screen, scans red metrics, frustrated exhale, slight shoulder drop\nCamera: strict over-the-shoulder close framing, locked on monitor and shoulder line, no direct face-to-camera\nLighting/mood: tense, low-key cinematic anime lighting with red monitor spill and subtle rim light\nColor palette: near-black office, deep crimson reds, steel gray shadows\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, grounded seinen realism, cinematic composition\nTiming/beats: 0-2.5s dashboard read, 2.5-4s frustration hold\nAudio: low room tone\nConstraints: same dentist identity across trailer, no logos, no text overlays, fictional adult only\nAvoid: direct camera stare, center portrait framing, bright office lighting, photoreal skin texture, CGI plastic look, shaky motion, unreadable UI",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772394930,
+    "created_at": 1772394805,
+    "error": null,
+    "expires_at": 1772398530,
+    "id": "video_69a4993504a081909c6c1c7a70ac50320b5e34ded70c886c",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, opening problem shot\nPrimary request: over-the-shoulder dentist staring at a dashboard that is a sea of red, clearly frustrated\nScene/background: dark dental office at night, monitor as dominant light source\nSubject: dashboard first, dentist seen from behind and side profile only\nAction: dentist leans in toward screen, scans red metrics, frustrated exhale, slight shoulder drop\nCamera: strict over-the-shoulder close framing, locked on monitor and shoulder line, no direct face-to-camera\nLighting/mood: tense, low-key cinematic anime lighting with red monitor spill and subtle rim light\nColor palette: near-black office, deep crimson reds, steel gray shadows\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, grounded seinen realism, cinematic composition\nTiming/beats: 0-2.5s dashboard read, 2.5-4s frustration hold\nAudio: low room tone\nConstraints: same dentist identity across trailer, no logos, no text overlays, fictional adult only\nAvoid: direct camera stare, center portrait framing, bright office lighting, photoreal skin texture, CGI plastic look, shaky motion, unreadable UI",
+    "remixed_from_video_id": null,
+    "seconds": "4",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

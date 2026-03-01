@@ -1,0 +1,32 @@
+{
+  "create": {
+    "completed_at": null,
+    "created_at": 1772394937,
+    "error": null,
+    "expires_at": null,
+    "id": "video_69a499b90fcc819390e55b9f3d415e9f076eb4905b8e7b32",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 0,
+    "prompt": "Use case: 30-second dental business trailer, contrast and opportunity\nPrimary request: dentist leaves office, friend arrives in a generic luxury supercar, then they reach a visibly busier dental clinic, and friend points to a clean green Root Data dashboard\nScene/background: office exit curbside, then active clinic lobby, then consultation room\nSubject: same two fictional adult dentists, continuity maintained\nAction: struggling dentist exits, friend pickup, busy clinic reveal, dashboard explanation with clear green state\nCamera: smooth cinematic anime sequence with clean match cuts and stable motion\nLighting/mood: cool stress at start to brighter confident tone by dashboard reveal\nColor palette: muted neutrals to warm neutrals with controlled emerald and teal accents\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, grounded cinematic realism\nTiming/beats: 0-3s exit and pickup, 3-7s busy clinic proof, 7-12s green dashboard explanation\nAudio: subtle city and lobby ambience, calm uplift underscore\nConstraints: same dentist and friend identities, same car silhouette language, no visible logos or badges, no text overlays\nAvoid: chaotic extras, exaggerated acting, glossy ad over-effects, photoreal textures, warped hands/faces",
+    "remixed_from_video_id": null,
+    "seconds": "12",
+    "size": "1280x720",
+    "status": "queued"
+  },
+  "final": {
+    "completed_at": 1772395363,
+    "created_at": 1772394937,
+    "error": null,
+    "expires_at": 1772398963,
+    "id": "video_69a499b90fcc819390e55b9f3d415e9f076eb4905b8e7b32",
+    "model": "sora-2-pro",
+    "object": "video",
+    "progress": 100,
+    "prompt": "Use case: 30-second dental business trailer, contrast and opportunity\nPrimary request: dentist leaves office, friend arrives in a generic luxury supercar, then they reach a visibly busier dental clinic, and friend points to a clean green Root Data dashboard\nScene/background: office exit curbside, then active clinic lobby, then consultation room\nSubject: same two fictional adult dentists, continuity maintained\nAction: struggling dentist exits, friend pickup, busy clinic reveal, dashboard explanation with clear green state\nCamera: smooth cinematic anime sequence with clean match cuts and stable motion\nLighting/mood: cool stress at start to brighter confident tone by dashboard reveal\nColor palette: muted neutrals to warm neutrals with controlled emerald and teal accents\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, grounded cinematic realism\nTiming/beats: 0-3s exit and pickup, 3-7s busy clinic proof, 7-12s green dashboard explanation\nAudio: subtle city and lobby ambience, calm uplift underscore\nConstraints: same dentist and friend identities, same car silhouette language, no visible logos or badges, no text overlays\nAvoid: chaotic extras, exaggerated acting, glossy ad over-effects, photoreal textures, warped hands/faces",
+    "remixed_from_video_id": null,
+    "seconds": "12",
+    "size": "1280x720",
+    "status": "completed"
+  }
+}

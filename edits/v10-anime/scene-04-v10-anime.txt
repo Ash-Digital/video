@@ -1,0 +1,13 @@
+Use case: 30-second dental business trailer, demand proof
+Primary request: dentist looks out and sees a line of patients outside his office
+Scene/background: clinic exterior visible through doorway or window perspective
+Subject: same dentist in foreground, adult patient queue outside
+Action: reveal line, dentist reacts with subtle relief and confidence
+Camera: over-shoulder reveal toward exterior, gentle move and hold
+Lighting/mood: bright credible daytime optimism, polished anime daylight rendering
+Color palette: clean neutrals with soft green accents and warm sunlight
+Style/format: premium 2D anime film look, hand-drawn linework, cel shading, grounded cinematic realism
+Timing/beats: 0-2s queue reveal, 2-4s reaction hold
+Audio: natural street ambience with soft positive underscore
+Constraints: orderly realistic queue, no logos, no text overlays, continuity of clinic architecture
+Avoid: duplicated faces, crowd chaos, overacted reaction, flat TV-cartoon look

@@ -1,0 +1,15 @@
+{
+  "completed_at": 1772396354,
+  "created_at": 1772395649,
+  "error": null,
+  "expires_at": 1772399954,
+  "id": "video_69a49c81aa9481988a2df54367dcf1400777a5a808674e6b",
+  "model": "sora-2-pro",
+  "object": "video",
+  "progress": 100,
+  "prompt": "Use case: 30-second dental business trailer, closing success image\nPrimary request: dentist gets into his own generic luxury supercar next to his friend and they pull off together\nScene/background: clinic exterior at golden hour\nSubject: same two dentists, two matching luxury supercar silhouettes\nAction: dentist enters, friend in adjacent car, both drive away smoothly\nCamera: low cinematic three-quarter angle, composed final hero framing\nLighting/mood: warm premium confidence with sunset rim light and restrained bloom\nColor palette: graphite metallics, amber highlights, natural skin tones, subtle teal shadows\nStyle/format: premium 2D anime film look, hand-drawn linework, cel shading, cinematic finish\nTiming/beats: 0-2s enter cars, 2-6s pull-off, 6-8s optional hold\nAudio: restrained engine tone and cinematic resolve\nConstraints: no visible logos or badges, no text overlays, continuity of character and car design\nAvoid: aggressive motion blur, music-video effects, plastic CGI surfaces, distortion in wheels or body panels",
+  "remixed_from_video_id": null,
+  "seconds": "8",
+  "size": "1280x720",
+  "status": "completed"
+}

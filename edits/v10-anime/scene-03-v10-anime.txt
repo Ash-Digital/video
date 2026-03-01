@@ -1,0 +1,13 @@
+Use case: 30-second dental business trailer, adoption moment
+Primary request: dentist returns to his office, loads Root Data, dashboard transitions from red to green
+Scene/background: same original office continuity
+Subject: same dentist, focused and determined
+Action: dashboard loads in red, then reorganizes clearly to green as dentist posture relaxes
+Camera: medium close on dentist and monitor, controlled subtle push-in
+Lighting/mood: tension releasing into clarity, soft anime bloom on highlights
+Color palette: red-to-green transition with graphite neutrals and clean teal highlights
+Style/format: premium 2D anime film look, hand-drawn linework, cel shading, realistic acting beats
+Timing/beats: 0-1.5s red state, 1.5-3s transition, 3-4s green hold
+Audio: subtle UI tone and positive ambience
+Constraints: readable dashboard states, no text overlays, continuity with scene 1 office layout
+Avoid: glitch artifacts, overglow, unreadable UI blocks, extra limbs or finger distortions
